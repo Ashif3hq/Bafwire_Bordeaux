@@ -1,8 +1,8 @@
 {
-  "enabled": false,
+  "enabled": true,
   "provider": "ga4",
   "gtmContainerId": "",
-  "ga4MeasurementId": "",
+  "ga4MeasurementId": "G-JC48FYY1T6",
   "plausibleDomain": "",
   "trackEvents": {
     "articleOpen": true,

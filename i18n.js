@@ -157,7 +157,15 @@ const FR_TEXT = /*FR*/{
   "This space is for local shops, services and events. One clear message, always labelled.": "Cet espace est réservé aux commerces, services et événements locaux. Un message clair, toujours signalé.",
   "How it works": "Comment ça marche",
   "Merry Christmas and a happy New Year": "Joyeux Noël et bonne année",
-  "from Bafwire Bordeaux": "de la part de Bafwire Bordeaux"
+  "from Bafwire Bordeaux": "de la part de Bafwire Bordeaux",
+  "Cookie and privacy preferences": "Préférences de cookies et de confidentialité",
+  "Your privacy.": "Votre vie privée.",
+  "Your theme and reading list are stored on this device. {vendor} loads only if you accept.": "Votre thème et votre liste de lecture sont enregistrés sur cet appareil. {vendor} ne se charge que si vous acceptez.",
+  "Essential only": "Essentiel uniquement",
+  "Accept all": "Tout accepter",
+  "Cookie settings": "Gérer les cookies",
+  "Preferences saved: analytics cookies enabled": "Choix enregistré : cookies de mesure d’audience activés",
+  "Preferences saved: essential storage only": "Choix enregistré : stockage essentiel uniquement"
 }/*END*/;
 
 const LANG = (() => {

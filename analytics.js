@@ -4,6 +4,7 @@
 (function () {
   const CONSENT_KEY = "bordeaux_consent";
   const script = document.currentScript;
+  const THIRTEEN_MONTHS = 395 * 24 * 60 * 60; // the longest life CNIL recommends for a statistics cookie
   let config = null;
   let loaded = false;
 
@@ -40,6 +41,9 @@
       ad_user_data: "denied",
       ad_personalization: "denied"
     });
+    // With "set", not in "config": Google's script ignores cookie settings given there and
+    // would write its cookies for all of bafwire.com, where refusing could not delete them.
+    window.gtag("set", { cookie_domain: location.hostname, cookie_expires: THIRTEEN_MONTHS, cookie_update: false, cookie_flags: "SameSite=Lax;Secure" });
     if (gtmId) {
       // Tag Manager wins over a direct GA4 ID, so visits are never counted twice.
       // The gtm.js event is what fires the container's page view triggers.
@@ -47,7 +51,7 @@
       addScript(`https://www.googletagmanager.com/gtm.js?id=${encodeURIComponent(gtmId)}`);
     } else {
       window.gtag("js", new Date());
-      window.gtag("config", ga4Id, { cookie_domain: location.hostname, cookie_flags: "SameSite=Lax;Secure" });
+      window.gtag("config", ga4Id);
       addScript(`https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(ga4Id)}`);
     }
   }
@@ -77,7 +81,7 @@
       if (loaded) { location.reload(); return; }
     }
     if (typeof window.showToast === "function") {
-      window.showToast(choice === "all" ? "Preferences saved: analytics cookies enabled" : "Preferences saved: essential storage only");
+      window.showToast(T(choice === "all" ? "Preferences saved: analytics cookies enabled" : "Preferences saved: essential storage only"));
     }
   }
 
@@ -87,12 +91,12 @@
     if (!(config.provider === "plausible" ? config.plausibleDomain : config.gtmContainerId || config.ga4MeasurementId)) return;
     const vendor = config.provider === "plausible" ? "Plausible" : "Google Analytics";
     (document.querySelector(".skip-link") || script).insertAdjacentHTML("afterend", `
-  <div class="consent-banner" id="consentBanner" role="region" aria-label="Cookie and privacy preferences">
+  <div class="consent-banner" id="consentBanner" role="region" aria-label="${T("Cookie and privacy preferences")}">
     <div class="container consent-inner">
-      <p class="consent-text"><strong>Your privacy.</strong> Your theme and reading list are stored on this device. ${vendor} loads only if you accept. <a href="/privacy.html">Privacy policy</a></p>
+      <p class="consent-text"><strong>${T("Your privacy.")}</strong> ${T("Your theme and reading list are stored on this device. {vendor} loads only if you accept.", { vendor })} <a href="/privacy.html">${T("Privacy policy")}</a></p>
       <div class="consent-actions">
-        <button type="button" class="consent-btn" id="consentRejectBtn">Essential only</button>
-        <button type="button" class="consent-btn" id="consentAcceptBtn">Accept all</button>
+        <button type="button" class="consent-btn" id="consentRejectBtn">${T("Essential only")}</button>
+        <button type="button" class="consent-btn" id="consentAcceptBtn">${T("Accept all")}</button>
       </div>
     </div>
   </div>`);
@@ -102,14 +106,17 @@
     document.getElementById("consentAcceptBtn").addEventListener("click", () => choose("all"));
     rejectBtn.addEventListener("click", () => choose("essential"));
 
-    document.querySelector(".subpage-footer-links, .footer-col[aria-label=Legal]")
-      ?.insertAdjacentHTML("beforeend", '<button type="button" id="cookiePrefsBtn">Cookie settings</button>');
+    document.querySelector(".subpage-footer-links, .footer-col[data-cookie-settings]")
+      ?.insertAdjacentHTML("beforeend", `<button type="button" id="cookiePrefsBtn">${T("Cookie settings")}</button>`);
     document.getElementById("cookiePrefsBtn")?.addEventListener("click", () => {
       banner.classList.add("show");
       banner.scrollIntoView({ block: "center" });
       rejectBtn.focus({ preventScroll: true });
     });
   }
+
+  // Google's script can write a cookie again while the page closes after a refusal
+  if (!hasConsent()) deleteAnalyticsCookies();
 
   const domReady = new Promise(done => {
     if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", done);
