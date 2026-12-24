@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /owner
+
+Sitemap: https://bordeaux.bafwire.com/sitemap.xml
+Sitemap: https://bordeaux.bafwire.com/news-sitemap.xml

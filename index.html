@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bafwire Bordeaux — News, Business, Jobs and Events</title>
+  <meta name="description" content="News from Bordeaux: business, jobs and visas, events, culture, science and technology. Every story links to its source." />
+  <link rel="canonical" href="https://bordeaux.bafwire.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Bafwire Bordeaux" />
+  <meta property="og:title" content="Bafwire Bordeaux — News, Business, Jobs and Events" />
+  <meta property="og:locale" content="en_GB" />
+  <meta property="og:locale:alternate" content="fr_FR" />
+  <meta property="og:url" content="https://bordeaux.bafwire.com/" />
+  <link rel="icon" href="/favicon.ico" sizes="32x32" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/favicon-16.png" />
+  <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta name="theme-color" content="#121212" />
+
+  <!-- Self-hosted Editorial Typography -->
+  <link rel="preload" href="assets/fonts/newsreader-normal.woff2" as="font" type="font/woff2" crossorigin />
+
+  <link rel="stylesheet" href="styles.css" />
+  <script src="i18n.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#frontPage">Skip to content</a>
+
+  <!-- House Ad / Sponsor Strip (configured via data/ads.json) -->
+  <div class="sponsor-strip" id="sponsorStrip" aria-label="Sponsored message" style="display:none;"></div>
+
+  <!-- Site header: brand, sections, tools -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#" class="brand" id="brandHome" aria-label="Bafwire Bordeaux front page">Ba<i>f</i><b>wire</b><span>.</span><small>Bordeaux</small></a>
+
+      <nav class="nav-tabs" id="categoryTabs" aria-label="Sections">
+        <button type="button" class="nav-tab active" data-category="all" aria-current="page">Home</button>
+        <button type="button" class="nav-tab" data-category="news">News</button>
+        <button type="button" class="nav-tab" data-category="business">Business</button>
+        <button type="button" class="nav-tab" data-category="jobs">Jobs &amp; Visas</button>
+        <button type="button" class="nav-tab" data-category="whatson">What’s On</button>
+        <button type="button" class="nav-tab" data-category="culture">Culture</button>
+        <button type="button" class="nav-tab" data-category="tech">Science &amp; Tech</button>
+      </nav>
+
+      <div class="header-tools">
+        <button type="button" class="tool-btn lang-btn" data-lang-switch lang="fr" aria-label="Lire ce site en français">FR</button>
+        <button type="button" class="tool-btn" id="searchToggleBtn" aria-label="Search" aria-expanded="false" aria-controls="searchPanel">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+        <button type="button" class="tool-btn" id="savedToggleBtn" aria-pressed="false" aria-label="Saved stories">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
+          <span class="count-badge" id="savedCount">0</span>
+        </button>
+        <button type="button" class="tool-btn" id="themeToggleBtn" aria-label="Switch to dark mode">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          <span class="visually-hidden" id="themeLabel">Dark mode</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="search-panel" id="searchPanel" hidden>
+      <form class="container search-box" role="search" id="searchForm">
+        <label for="searchInput" class="visually-hidden">Search Bafwire Bordeaux</label>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="search" id="searchInput" class="search-input" placeholder="Search stories, topics, people…" autocomplete="off" />
+        <span class="search-hint">Press <kbd>/</kbd> to search, <kbd>Esc</kbd> to close</span>
+      </form>
+    </div>
+  </header>
+
+  <!-- Hero: today's lead story (home page only) -->
+  <section class="hero" id="hero" aria-label="Lead story"></section>
+
+  <!-- Front page / section listing -->
+  <main class="container main-content" id="frontPage" tabindex="-1">
+    <!-- Section / search / saved heading (hidden on the home page) -->
+    <header class="listing-header" id="listingHeader" hidden>
+      <h1 id="listingTitle"></h1>
+      <p id="listingDesc"></p>
+    </header>
+
+    <!-- Top stories under the hero + editor's picks -->
+    <section class="front-top" id="frontTop" aria-label="Top stories">
+      <div class="top-stories">
+        <h2 class="eyebrow-heading"><span class="eyebrow-rule"></span>Top stories</h2>
+        <div class="secondary-grid" id="secondaryStories"></div>
+      </div>
+      <aside class="mostread-col" aria-labelledby="mostReadHeading">
+        <h2 class="eyebrow-heading" id="mostReadHeading"><span class="eyebrow-rule"></span>Editor’s picks</h2>
+        <ol class="mostread-list" id="trendingList"></ol>
+      </aside>
+    </section>
+
+    <!-- Latest stories river + sidebar -->
+    <div class="river-wrap" id="riverWrap">
+      <section class="river" aria-labelledby="gridHeading">
+        <div class="section-rule">
+          <h2 id="gridHeading">Latest</h2>
+          <span class="grid-count" id="gridCount"></span>
+        </div>
+        <div class="river-list" id="articlesGrid"></div>
+        <button type="button" class="load-more" id="loadMoreBtn" hidden>More stories</button>
+      </section>
+
+      <aside class="sidebar" aria-label="Contact and partners">
+        <section class="newsletter-box" id="newsletter" aria-labelledby="newsletterHeading" hidden>
+          <h2 id="newsletterHeading">The Bordeaux newsletter</h2>
+          <p>The new stories from Bafwire Bordeaux in one free email, in the morning when there is news.</p>
+          <form class="newsletter-form" data-newsletter="sidebar">
+            <label for="newsletterEmail" class="visually-hidden">Email address</label>
+            <input type="email" id="newsletterEmail" name="email" class="newsletter-input" placeholder="Email address" autocomplete="email" required />
+            <input type="text" name="website" class="newsletter-hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+            <button type="submit" class="newsletter-btn">Sign up</button>
+          </form>
+          <div class="newsletter-msg" role="status" aria-live="polite"></div>
+          <p class="newsletter-fine">By signing up you agree to receive this newsletter. Unsubscribe any time. <a href="privacy.html">Privacy policy</a></p>
+        </section>
+        <section class="tip-box" aria-labelledby="tipHeading">
+          <h2 id="tipHeading">Tell us what’s happening</h2>
+          <p>An event, a question or a story we should look at? Send us the details and a link if you have one.</p>
+          <a class="btn btn-outline btn-sm" href="mailto:hello@ashiflabs.com?subject=Bafwire%20Bordeaux%3A%20story%20tip">Send a tip</a>
+        </section>
+        <div id="sidebarAd"></div>
+      </aside>
+    </div>
+
+    <!-- Personal picks, based on what this reader has opened (home page only) -->
+    <section class="for-you" id="forYou" aria-labelledby="forYouHeading" hidden>
+      <div class="section-rule"><h2 id="forYouHeading">Picked for you</h2><span class="grid-count" id="forYouNote"></span></div>
+      <div class="for-you-grid" id="forYouGrid"></div>
+    </section>
+
+    <!-- Running topics with several stories, grouped (home page only) -->
+    <section class="topic-strip" id="topicStrip" aria-label="Running stories" hidden></section>
+
+    <!-- Section fronts (home page only) -->
+    <div class="section-fronts" id="sectionFronts"></div>
+  </main>
+
+  <!-- Full-page article reader -->
+  <div class="reader" id="articleModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" tabindex="-1" hidden>
+    <div class="reader-progress" aria-hidden="true"><span id="readerProgress"></span></div>
+    <div class="reader-bar">
+      <div class="reader-bar-inner">
+        <div class="reader-left">
+        <button type="button" class="reader-back" id="modalCloseBtn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+          <span>Back</span>
+        </button>
+        <span class="reader-timeleft" id="readerTimeLeft"></span>
+        </div>
+        <a href="#" class="reader-brand" id="readerBrand">Ba<i>f</i><b>wire</b><span>.</span><small>Bordeaux</small></a>
+        <div class="reader-actions">
+          <button type="button" class="text-btn" id="modalSaveBtn" aria-pressed="false">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
+            <span id="modalSaveLabel">Save</span>
+          </button>
+          <button type="button" class="text-btn" id="modalShareBtn">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><path d="M16 6l-4-4-4 4"/><path d="M12 2v13"/></svg>
+            <span>Share</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <article class="reader-article">
+      <header class="reader-head">
+        <div class="story-kicker" id="modalMetaTop"></div>
+        <h1 class="modal-title" id="modalTitle"></h1>
+        <p class="reader-dek" id="modalDek"></p>
+        <div class="modal-byline" id="modalByline"></div>
+      </header>
+      <figure class="reader-figure">
+        <div class="modal-art" id="modalArt"></div>
+        <figcaption class="art-credit" id="modalArtCredit"></figcaption>
+      </figure>
+      <div class="reader-body">
+        <aside class="takeaway-box" id="modalTakeaways"></aside>
+        <div class="modal-prose" id="modalProse"></div>
+        <p class="reader-topic" id="modalTopic" hidden></p>
+        <p class="reader-source" id="modalSource"></p>
+        <div class="up-next" id="upNext"></div>
+        <div id="modalSponsor"></div>
+      </div>
+    </article>
+
+    <section class="reader-related" aria-labelledby="relatedHeading">
+      <div class="reader-related-inner">
+        <h2 class="rail-heading" id="relatedHeading">Read next</h2>
+        <div class="related-grid" id="relatedStories"></div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-about">
+          <div class="footer-brand">Ba<i>f</i><b>wire</b><span>.</span><small>Bordeaux</small></div>
+          <p>News from Bordeaux, published by AshifLabs. Every story links to its source and says how we know it.</p>
+        </div>
+        <nav class="footer-col" aria-label="Sections">
+          <h3>Sections</h3>
+          <a href="#" data-footer-cat="news">News</a>
+          <a href="#" data-footer-cat="business">Business</a>
+          <a href="#" data-footer-cat="jobs">Jobs &amp; Visas</a>
+          <a href="#" data-footer-cat="whatson">What’s On</a>
+          <a href="#" data-footer-cat="culture">Culture</a>
+          <a href="#" data-footer-cat="tech">Science &amp; Tech</a>
+        </nav>
+        <nav class="footer-col" aria-label="Company">
+          <h3>Bafwire Bordeaux</h3>
+          <a href="news/">All stories</a>
+          <a href="about.html">About us</a>
+          <a href="about.html#labels">How we label sources</a>
+          <a href="#newsletter" data-newsletter-link hidden>Newsletter</a>
+          <a href="advertise.html">Advertise</a>
+          <a href="https://bafwire.com" target="_blank" rel="noopener">Bafwire science news</a>
+        </nav>
+        <nav class="footer-col" aria-label="Legal">
+          <h3>Legal</h3>
+          <a href="legal.html">Legal notice</a>
+          <a href="privacy.html">Privacy policy</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">© <span id="footerYear">2026</span> <span>AshifLabs. All rights reserved.</span></div>
+    </div>
+  </footer>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="analytics.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

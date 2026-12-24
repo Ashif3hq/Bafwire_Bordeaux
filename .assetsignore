@@ -1,0 +1,17 @@
+# Files that are not part of the public site (read by wrangler when uploading assets).
+# A leading / matches only the repo root. Add new internal files here.
+.git
+.github
+wrangler.jsonc
+.assetsignore
+.gitignore
+/AGENTS.md
+/CLAUDE.md
+/README.md
+/.claude
+/docs
+/scripts
+/worker
+__pycache__
+.wrangler
+node_modules

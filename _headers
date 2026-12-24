@@ -1,0 +1,18 @@
+# no-transform stops Cloudflare from adding its own visitor statistics script to the pages.
+# privacy.html says that this site loads no statistics. Add new pages here.
+/
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
+/about
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
+/privacy
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
+/legal
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
+/advertise
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
+/owner
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
+/news/*
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
+/fr/news/*
+  Cache-Control: public, max-age=0, must-revalidate, no-transform

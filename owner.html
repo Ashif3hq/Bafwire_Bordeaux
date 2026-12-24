@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#FAF9F6" />
+  <title>Owner Studio — Bafwire Bordeaux</title>
+  <link rel="icon" href="/favicon.ico" sizes="32x32" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/favicon-16.png" />
+  <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta name="theme-color" content="#121212" />
+  <link rel="stylesheet" href="/owner.css" />
+  <link rel="stylesheet" href="/owner-editor.css" />
+</head>
+<body>
+  <div id="boot" class="boot" aria-live="polite">
+    <div class="boot-brand">Ba<i>f</i><b>wire</b><span>.</span><small>Bordeaux</small></div>
+    <span class="spinner" aria-hidden="true"></span>
+    <span class="boot-text">Opening Owner Studio…</span>
+  </div>
+
+  <!-- ============================ LOGIN ============================ -->
+  <section id="loginView" class="login-view hidden" aria-label="Owner Studio sign in">
+    <div class="login-card">
+      <div class="brand-line">
+        <a class="brand" href="/">Ba<i>f</i><b>wire</b><span>.</span><small>Bordeaux</small></a>
+        <span class="badge-soft">Owner Studio</span>
+      </div>
+
+      <div id="loginStepEmail">
+        <h1>Welcome back</h1>
+        <p class="muted">Sign in with a one-time code sent to your email. No password to remember.</p>
+        <form id="otpRequestForm" novalidate>
+          <div class="field">
+            <label class="label" for="loginEmail">Your email</label>
+            <input id="loginEmail" name="email" type="email" class="input" autocomplete="email" spellcheck="false" required />
+            <span class="hint">For the owner, editors and invited journalists.</span>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block" id="otpRequestBtn">Email me a sign-in code</button>
+        </form>
+      </div>
+
+      <div id="loginStepCode" class="hidden">
+        <h1>Check your inbox</h1>
+        <p class="muted">We sent a 6-digit code to <strong id="otpEmailEcho"></strong>. It expires in 10 minutes.</p>
+        <form id="otpVerifyForm" novalidate>
+          <div class="field">
+            <label class="label" for="otpCode">6-digit code</label>
+            <input id="otpCode" name="code" type="text" class="input input-code" inputmode="numeric" pattern="[0-9]*" maxlength="6" autocomplete="one-time-code" placeholder="••••••" required />
+          </div>
+          <button type="submit" class="btn btn-primary btn-block" id="otpVerifyBtn">Verify &amp; open Owner Studio</button>
+        </form>
+        <div class="login-links">
+          <button type="button" class="link-btn" id="resendOtpBtn">Resend code</button>
+          <button type="button" class="link-btn" id="changeEmailBtn">Use a different email</button>
+        </div>
+      </div>
+
+      <p class="login-error hidden" id="loginError" role="alert"></p>
+      <p class="login-foot">Write stories, add photos and manage Bafwire Bordeaux. <a href="/">← Back to the site</a></p>
+    </div>
+  </section>
+
+  <!-- ============================ STUDIO ============================ -->
+  <div id="studioView" class="studio hidden">
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="/" title="Open the site">Ba<i>f</i><b>wire</b><span>.</span><small>Bordeaux</small> <span class="badge-soft">Owner Studio</span></a>
+        <div class="topbar-right">
+          <span class="who" id="whoEmail"></span>
+          <a class="btn btn-ghost btn-sm" href="/" target="_blank" rel="noopener">View site ↗</a>
+          <button class="btn btn-ghost btn-sm" id="logoutBtn" type="button">Log out</button>
+        </div>
+      </div>
+      <nav class="tabs" aria-label="Owner Studio sections">
+        <button class="tab is-active" data-tab="stories" type="button">Stories</button>
+        <button class="tab" data-tab="team" data-owner-only type="button">Team</button>
+        <button class="tab" data-tab="newsletter" data-owner-only type="button">Newsletter</button>
+        <button class="tab" data-tab="settings" data-owner-only type="button">Site settings</button>
+      </nav>
+    </header>
+
+    <main class="content">
+      <!-- --------------------------- STORIES --------------------------- -->
+      <section id="tab-stories" class="tab-panel">
+        <div class="panel-head">
+          <div>
+            <h1>Stories</h1>
+            <p class="muted" id="storiesIntro"></p>
+          </div>
+          <button class="btn btn-primary" id="newStoryBtn" type="button">Write a story</button>
+        </div>
+
+        <div id="restoreBar" class="restore-bar hidden" role="status"></div>
+
+        <div id="draftsPanel" class="drafts-panel hidden"></div>
+
+        <h2 class="list-heading">Published</h2>
+        <div class="toolbar">
+          <input class="input search" id="storySearch" type="search" placeholder="Search by title, source, author or ID…" aria-label="Search stories" />
+          <select class="input select" id="storyCategoryFilter" aria-label="Filter by category">
+            <option value="">All categories</option>
+          </select>
+          <span class="toolbar-meta" id="storyCount"></span>
+          <button class="btn btn-ghost btn-sm" id="reloadFilesBtn" type="button" title="Reload stories and settings from GitHub">Reload</button>
+        </div>
+
+        <div id="storiesList" class="stories-list"><div class="empty">Loading stories…</div></div>
+      </section>
+
+      <!-- ----------------------------- TEAM ---------------------------- -->
+      <section id="tab-team" class="tab-panel hidden">
+        <div class="panel-head">
+          <div>
+            <h1>Team</h1>
+            <p class="muted">Everyone signs in with their own email. Nothing goes live until you approve it, unless you let editors publish.</p>
+          </div>
+        </div>
+        <div class="card">
+          <h2>Invite someone</h2>
+          <form id="inviteForm" class="invite-form" novalidate>
+            <div class="field">
+              <label class="label" for="inviteName">Name</label>
+              <input class="input" id="inviteName" autocomplete="off" placeholder="Used as their byline" />
+            </div>
+            <div class="field">
+              <label class="label" for="inviteEmail">Email</label>
+              <input class="input" id="inviteEmail" type="email" autocomplete="off" spellcheck="false" placeholder="name@example.com" />
+            </div>
+            <div class="field">
+              <label class="label" for="inviteRole">Access</label>
+              <select class="input select" id="inviteRole">
+                <option value="writer">Journalist</option>
+                <option value="editor">Editor</option>
+              </select>
+            </div>
+            <button class="btn btn-primary" id="inviteBtn" type="submit">Send invitation</button>
+          </form>
+          <p class="hint"><strong>Journalists</strong> write their own stories and suggest edits. <strong>Editors</strong> also see, improve and send back every journalist’s story. Neither can delete stories, send the newsletter, change settings or manage people. To change someone’s access, invite them again with the same email.</p>
+        </div>
+        <div class="card">
+          <h2>Publishing</h2>
+          <label class="switch-row" for="editorsPublish">
+            <input type="checkbox" id="editorsPublish" class="switch" disabled />
+            <span class="switch-text">
+              <strong>Editors can publish without my approval</strong>
+              <span class="hint">Off: every story waits for you. On: editors publish and approve stories themselves.</span>
+            </span>
+          </label>
+        </div>
+        <div class="card">
+          <h2>People with access</h2>
+          <div id="teamList" class="table-wrap"><div class="empty">Loading…</div></div>
+        </div>
+      </section>
+
+      <!-- ------------------------- NEWSLETTER ------------------------- -->
+      <section id="tab-newsletter" class="tab-panel hidden">
+        <div class="panel-head">
+          <div>
+            <h1>Newsletter</h1>
+            <p class="muted">Only for Bafwire Bordeaux. Its subscribers are kept apart from bafwire.com, and nobody can list their addresses here.</p>
+          </div>
+        </div>
+        <div class="stat-grid">
+          <div class="stat-card">
+            <span class="stat-label">Subscribers</span>
+            <span class="stat-value" id="nlCount">–</span>
+            <span class="stat-sub">People on the list</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">Last newsletter</span>
+            <span class="stat-value stat-value-sm" id="nlLast">–</span>
+            <span class="stat-sub" id="nlLastSub"></span>
+          </div>
+        </div>
+        <div class="card">
+          <h2>Next newsletter</h2>
+          <p class="muted small">Stories of the last 8 days that were not in a newsletter yet, the front-page lead first. Partner stories stay out.</p>
+          <div id="nlStories"><div class="empty">Loading…</div></div>
+          <div class="send-now-row">
+            <button class="btn btn-primary" id="nlSend" type="button" disabled>Send to subscribers</button>
+            <button class="btn" id="nlTest" type="button" disabled>Send a test to me</button>
+          </div>
+        </div>
+        <div class="card">
+          <h2>Every morning</h2>
+          <label class="switch-row" for="nlAuto">
+            <input type="checkbox" id="nlAuto" class="switch" disabled />
+            <span class="switch-text">
+              <strong>Send automatically every morning (8:00 in summer, 7:00 in winter)</strong>
+              <span class="hint">Only on days with new stories. Off: nothing goes out until you press Send.</span>
+            </span>
+          </label>
+        </div>
+      </section>
+
+      <!-- ------------------------- SITE SETTINGS ---------------------- -->
+      <section id="tab-settings" class="tab-panel hidden">
+        <div class="panel-head">
+          <div>
+            <h1>Site settings</h1>
+            <p class="muted">Visitor statistics and ads. Changes commit to GitHub and go live in about 2–3 minutes.</p>
+          </div>
+        </div>
+
+        <div class="card" id="analyticsCard">
+          <div class="card-head">
+            <h2>Analytics &amp; cookies</h2>
+            <label class="switch-inline" for="analyticsEnabled">
+              <input type="checkbox" id="analyticsEnabled" class="switch" />
+              <span id="analyticsEnabledLabel">Enabled</span>
+            </label>
+          </div>
+          <p class="muted small">Off until you add an ID made for this site. Never use the IDs of bafwire.com. When it is on, visitors are asked first, and nothing loads until they accept. Update <code>privacy.html</code> before switching it on.</p>
+          <div class="form-grid">
+            <div class="field">
+              <label class="label" for="analyticsProvider">Provider</label>
+              <select class="input select" id="analyticsProvider">
+                <option value="ga4">Google Analytics 4</option>
+                <option value="plausible">Plausible</option>
+              </select>
+            </div>
+            <div class="field" id="gtmField">
+              <label class="label" for="gtmId">Tag Manager container ID</label>
+              <input class="input" id="gtmId" placeholder="GTM-XXXXXXX" autocomplete="off" spellcheck="false" />
+              <span class="hint">Needs a published Google tag (GA4) inside the container.</span>
+            </div>
+            <div class="field" id="ga4Field">
+              <label class="label" for="ga4Id">GA4 measurement ID</label>
+              <input class="input" id="ga4Id" placeholder="G-XXXXXXXXXX" autocomplete="off" spellcheck="false" />
+              <span class="hint">GA4 → Admin → Data streams. Used only when no Tag Manager ID is set.</span>
+            </div>
+            <div class="field hidden" id="plausibleField">
+              <label class="label" for="plausibleDomain">Plausible domain</label>
+              <input class="input" id="plausibleDomain" placeholder="bordeaux.bafwire.com" autocomplete="off" spellcheck="false" />
+              <span class="hint">Only used when the provider above is Plausible.</span>
+            </div>
+          </div>
+          <div class="subhead">Events tracked after consent</div>
+          <div id="trackEventsGrid" class="events-grid"></div>
+          <div class="card-actions">
+            <span class="hint" id="analyticsDirtyHint"></span>
+            <button class="btn btn-primary" id="saveAnalyticsBtn" type="button">Save analytics settings</button>
+          </div>
+        </div>
+
+        <div class="card" id="adsCard">
+          <div class="card-head">
+            <h2>Ads on the site</h2>
+            <label class="switch-inline" for="adsEnabled">
+              <input type="checkbox" id="adsEnabled" class="switch" />
+              <span id="adsEnabledLabel">Enabled</span>
+            </label>
+          </div>
+          <p class="muted small">Plain links without tracking, always labelled as advertising. This site starts with the sidebar box only.</p>
+          <div id="adsForms"><div class="empty">Loading ad slots…</div></div>
+          <div class="card-actions">
+            <span class="hint" id="adsDirtyHint"></span>
+            <button class="btn btn-primary" id="saveAdsBtn" type="button">Save ad settings</button>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- ========================= STORY EDITOR (owner-editor.js) ========================= -->
+  <div id="editorView" class="editor hidden">
+    <header class="ed-bar">
+      <button class="btn btn-ghost btn-sm" id="edBack" type="button">← Stories</button>
+      <span class="ed-status" id="edStatus" role="status"></span>
+      <div class="ed-actions">
+        <button class="btn btn-sm" id="edPreview" type="button">Preview</button>
+        <button class="btn btn-sm hidden" id="edReturn" type="button">Send back</button>
+        <button class="btn btn-sm" id="edSave" type="button">Save draft</button>
+        <button class="btn btn-primary btn-sm" id="edPublish" type="button">Publish</button>
+      </div>
+    </header>
+    <div id="edNote" class="ed-note hidden"></div>
+    <div id="edError" class="ed-error hidden" role="alert"></div>
+
+    <div class="ed-grid">
+      <div class="ed-page">
+        <div id="edLead" class="ed-lead"></div>
+        <textarea id="edTitle" class="ed-title" rows="1" placeholder="Headline" aria-label="Headline" maxlength="220"></textarea>
+        <textarea id="edExcerpt" class="ed-excerpt" rows="1" placeholder="Summary: what happened, in one or two sentences" aria-label="Summary" maxlength="700"></textarea>
+        <div class="ed-tools" role="toolbar" aria-label="Text tools">
+          <button type="button" data-cmd="bold" title="Bold (Ctrl+B)" aria-label="Bold"><b>B</b></button>
+          <button type="button" data-cmd="italic" title="Italic (Ctrl+I)" aria-label="Italic"><i>I</i></button>
+          <button type="button" data-cmd="subscript" title="Subscript, as in H₂O" aria-label="Subscript">x<sub>2</sub></button>
+          <button type="button" data-cmd="superscript" title="Superscript, as in 10⁶" aria-label="Superscript">x<sup>2</sup></button>
+          <button type="button" data-cmd="link" title="Link (Ctrl+K)">Link</button>
+          <span class="ed-tools-gap"></span>
+          <button type="button" data-cmd="photo">Add photo</button>
+          <button type="button" data-cmd="quote">Add quote</button>
+          <span class="ed-count" id="edCount"></span>
+        </div>
+        <form id="edLinkForm" class="ed-link hidden" novalidate>
+          <input class="input" id="edLinkUrl" type="url" placeholder="Paste the web address" aria-label="Web address" autocomplete="off" />
+          <button class="btn btn-sm" type="submit">Add link</button>
+          <button class="btn btn-ghost btn-sm" type="button" id="edLinkRemove">Remove link</button>
+        </form>
+        <div id="edBody" class="ed-body" contenteditable="true" role="textbox" aria-multiline="true" aria-label="Story text" data-placeholder="Write or paste your story here. Drop a photo anywhere in the text."></div>
+        <label class="label" for="edTakeaways">Key points</label>
+        <textarea id="edTakeaways" class="input" rows="3" placeholder="Two to four short points, one per line. Shown in a box above the story."></textarea>
+      </div>
+
+      <aside class="ed-side" aria-label="Story details">
+        <section>
+          <h3>Before it goes live</h3>
+          <ul id="edChecks" class="ed-checks"></ul>
+        </section>
+        <section>
+          <h3 id="edCatLabel">Section</h3>
+          <div id="edCategory" class="ed-choices" role="radiogroup" aria-labelledby="edCatLabel"></div>
+        </section>
+        <section>
+          <h3 id="edSpecLabel">How do we know?</h3>
+          <div id="edEvidence" class="ed-options" role="radiogroup" aria-labelledby="edSpecLabel"></div>
+        </section>
+        <section class="ed-fields">
+          <h3>Source</h3>
+          <label class="field"><span class="label">Link to the announcement or report</span><input class="input" id="edSourceUrl" type="url" placeholder="https://…" autocomplete="off" spellcheck="false" /></label>
+          <label class="field"><span class="label">Name of the source</span><input class="input" id="edSource" placeholder="Ville de Bordeaux" autocomplete="off" /></label>
+        </section>
+        <section class="ed-fields">
+          <h3>Byline</h3>
+          <label class="field"><span class="label">Written by</span><input class="input" id="edAuthor" autocomplete="off" /></label>
+          <label class="field"><span class="label">Date</span><input class="input" id="edDate" type="date" /></label>
+        </section>
+        <section class="ed-fields">
+          <h3>Related stories</h3>
+          <div id="edRelated" class="ed-related"></div>
+          <input class="input" id="edRelatedSearch" type="search" placeholder="Search published stories" aria-label="Search published stories" autocomplete="off" />
+          <div id="edRelatedHits" class="ed-hits"></div>
+        </section>
+        <section class="ed-fields hidden" id="edCorrectionBox">
+          <h3>Correction</h3>
+          <label class="field"><span class="label">What was wrong?</span><textarea class="input" id="edCorrection" rows="3" placeholder="Shown to readers, with the date. Leave empty for small fixes."></textarea></label>
+        </section>
+        <details id="edFrench">
+          <summary>French version</summary>
+          <div class="ed-fields">
+            <p class="hint">Readers with a French browser see this. Without a headline, summary and text here, they see the English story.</p>
+            <label class="field"><span class="label">Headline</span><textarea class="input" id="edFrTitle" rows="2" maxlength="220" lang="fr"></textarea></label>
+            <label class="field"><span class="label">Summary</span><textarea class="input" id="edFrExcerpt" rows="3" maxlength="700" lang="fr"></textarea></label>
+            <label class="field"><span class="label">Text</span><textarea class="input" id="edFrBody" rows="10" lang="fr"></textarea><span class="hint">An empty line starts a new paragraph.</span></label>
+            <label class="field"><span class="label">Key points, one per line</span><textarea class="input" id="edFrTakeaways" rows="3" lang="fr"></textarea></label>
+            <label class="field"><span class="label">What the photo shows</span><input class="input" id="edFrImageAlt" lang="fr" /></label>
+          </div>
+        </details>
+        <details>
+          <summary>More options</summary>
+          <div class="ed-fields">
+            <label class="check-row" id="edFeaturedRow"><input type="checkbox" id="edFeatured" class="checkbox" /><span><strong>Front-page lead</strong><span class="hint">Replaces the current lead. Needs a strong landscape photo.</span></span></label>
+            <label class="field"><span class="label">Running topic</span><select class="input select" id="edTopic"></select></label>
+            <label class="field"><span class="label">Web address</span><input class="input" id="edId" spellcheck="false" autocomplete="off" /><span class="hint" id="edIdHint"></span></label>
+          </div>
+        </details>
+      </aside>
+    </div>
+  </div>
+
+  <!-- ========================= PHOTO PICKER (owner-photos.js) ========================= -->
+  <dialog id="photoDialog" class="photo-dialog" aria-labelledby="photoTitle"></dialog>
+
+  <!-- ========================= PREVIEW ========================= -->
+  <dialog id="previewDialog" class="preview-dialog" aria-label="Preview">
+    <div class="preview-bar">
+      <button class="btn btn-sm" type="button" data-width="full" aria-pressed="true">Computer</button>
+      <button class="btn btn-sm" type="button" data-width="phone" aria-pressed="false">Phone</button>
+      <button class="btn btn-ghost btn-sm" type="button" id="previewClose">Close</button>
+    </div>
+    <iframe id="previewFrame" title="Story preview" sandbox="allow-same-origin"></iframe>
+  </dialog>
+
+  <!-- ============================ MODAL ============================= -->
+  <div id="modalOverlay" class="overlay modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal">
+      <h3 id="modalTitle"></h3>
+      <p id="modalBody" class="modal-body"></p>
+      <textarea id="modalInput" class="input modal-input hidden" rows="4"></textarea>
+      <div class="modal-actions">
+        <button class="btn btn-ghost" id="modalCancelBtn" type="button">Cancel</button>
+        <button class="btn btn-primary" id="modalConfirmBtn" type="button">Confirm</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+
+  <script src="/owner.js"></script>
+  <script src="/owner-photos.js"></script>
+  <script src="/owner-editor.js"></script>
+</body>
+</html>
