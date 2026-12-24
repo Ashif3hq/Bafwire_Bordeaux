@@ -1,0 +1,39 @@
+{
+  "id": "short-slug-of-the-headline",
+  "title": "Specific, factual headline, under about 90 characters",
+  "excerpt": "What happened, in one or two sentences.",
+  "category": "news",
+  "specLevel": "official",
+  "author": "Bafwire Bordeaux",
+  "date": "Dec 24, 2026",
+  "image": "assets/img/photos/short-slug-of-the-headline.jpg",
+  "imageCredit": "Photo: Author / Wikimedia Commons, CC BY 4.0",
+  "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Name.jpg",
+  "imageAlt": "One sentence describing the photo",
+  "source": "Name of the organisation or news outlet",
+  "sourceUrl": "https://example.com/the-page-you-opened",
+  "body": [
+    "What happened, who, when, where. Inline HTML is allowed, e.g. <a href=\"https://example.com\">link</a>.",
+    "What it means for people in Bordeaux.",
+    "What is not known yet, or what happens next."
+  ],
+  "takeaways": [
+    "Key point 1",
+    "Key point 2"
+  ],
+  "related": [],
+  "fr": {
+    "title": "Le même titre en français",
+    "excerpt": "Ce qui s’est passé, en une ou deux phrases.",
+    "imageAlt": "Une phrase qui décrit la photo",
+    "body": [
+      "Autant de paragraphes qu’en anglais, dans le même ordre.",
+      "Ce que cela change pour les Bordelais.",
+      "Ce qu’on ne sait pas encore."
+    ],
+    "takeaways": [
+      "Point clé 1",
+      "Point clé 2"
+    ]
+  }
+}

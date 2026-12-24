@@ -1,0 +1,14 @@
+{
+  "enabled": false,
+  "provider": "ga4",
+  "gtmContainerId": "",
+  "ga4MeasurementId": "",
+  "plausibleDomain": "",
+  "trackEvents": {
+    "articleOpen": true,
+    "categoryFilter": true,
+    "adClick": true,
+    "search": true,
+    "bookmark": true
+  }
+}
