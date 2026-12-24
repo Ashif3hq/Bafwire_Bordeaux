@@ -14,10 +14,10 @@
     "source": "Ville de Bordeaux",
     "sourceUrl": "https://www.bordeaux.fr/agenda/bordeaux-et-la-nuit-des-lumieres-spectacle-son-et-lumiere",
     "body": [
-      "The façades of Place de la Bourse are the screen. “Bordeaux et la Nuit des Lumières” is projected on the three central buildings of the square every evening until Sunday, January 3, holidays included, <a href=\"https://www.bordeaux.fr/agenda/bordeaux-et-la-nuit-des-lumieres-spectacle-son-et-lumiere\">the city says</a>.",
+      "The façades of Place de la Bourse are the screen. “Bordeaux et la Nuit des Lumières” is projected on the three central façades of the square every evening until Sunday, January 3, holidays included, <a href=\"https://www.bordeaux.fr/agenda/bordeaux-et-la-nuit-des-lumieres-spectacle-son-et-lumiere\">the city says</a>.",
       "Each show lasts about ten minutes and a new one starts every 15 minutes, from 6:30pm. The city’s page gives 10pm in one place and 10:30pm in another for the end, so do not leave it to the last minute.",
       "There is more to see on foot. The Christmas market on Place des Quinconces, with 144 chalets, closes on December 27. The ice rink at Place Pey-Berland, the 16-metre tree next to it and the street illuminations stay <a href=\"https://www.bordeaux.fr/le-mag/bordeaux-en-fete-pour-noel\">until January 3</a>.",
-      "New this year: 18 more streets are lit, among them Rue Bouffard and Rue Montesquieu, and a giant teddy bear sits on Quai des Queyries on the right bank."
+      "New this year: 18 new sets of lights hang across streets, among them Rue Bouffard and Rue Montesquieu, and a giant teddy bear sits on Quai des Queyries on the right bank."
     ],
     "takeaways": [
       "Every evening from 6:30pm until January 3.",
@@ -33,10 +33,10 @@
       "excerpt": "Un son et lumière de dix minutes toutes les quinze minutes, dès 18h30. La patinoire et les illuminations restent aussi en place jusqu’au 3 janvier.",
       "imageAlt": "La place de la Bourse de nuit, reflétée dans le miroir d’eau, avant le spectacle de 2026",
       "body": [
-        "Les façades de la place de la Bourse servent d’écran. « Bordeaux et la Nuit des Lumières » est projeté sur les trois bâtiments centraux chaque soir jusqu’au dimanche 3 janvier, jours fériés compris, <a href=\"https://www.bordeaux.fr/agenda/bordeaux-et-la-nuit-des-lumieres-spectacle-son-et-lumiere\">indique la Ville</a>.",
+        "Les façades de la place de la Bourse servent d’écran. « Bordeaux et la Nuit des Lumières » est projeté sur les trois façades centrales chaque soir jusqu’au dimanche 3 janvier, jours fériés compris, <a href=\"https://www.bordeaux.fr/agenda/bordeaux-et-la-nuit-des-lumieres-spectacle-son-et-lumiere\">indique la Ville</a>.",
         "Chaque séance dure environ dix minutes et une nouvelle commence toutes les 15 minutes, dès 18h30. La page de la Ville indique la fin à 22h à un endroit et à 22h30 à un autre : mieux vaut ne pas arriver au dernier moment.",
         "D’autres rendez-vous se découvrent à pied. Le marché de Noël des Quinconces, avec ses 144 chalets, ferme le 27 décembre. La patinoire de la place Pey-Berland, le sapin de 16 mètres et les illuminations restent <a href=\"https://www.bordeaux.fr/le-mag/bordeaux-en-fete-pour-noel\">jusqu’au 3 janvier</a>.",
-        "Nouveauté de l’année : 18 rues supplémentaires sont éclairées, dont les rues Bouffard et Montesquieu, et un ours géant s’est installé quai des Queyries, rive droite."
+        "Nouveauté de l’année : 18 nouvelles illuminations traversent des rues, dont les rues Bouffard et Montesquieu, et un ours géant s’est installé quai des Queyries, rive droite."
       ],
       "takeaways": [
         "Chaque soir dès 18h30, jusqu’au 3 janvier.",
@@ -422,7 +422,7 @@
   {
     "id": "bordeaux-social-economy-prize-2026",
     "title": "Saved wood, half-price tiles and home-made preserves win Bordeaux’s social economy prize",
-    "excerpt": "Three local projects each receive €5,000. All of them give a second life to things that would be lost.",
+    "excerpt": "Three local projects each receive €5,000. They work with used wood, unused building materials and local organic vegetables.",
     "category": "business",
     "specLevel": "official",
     "author": "Bafwire Bordeaux",
@@ -434,10 +434,10 @@
     "source": "Bordeaux Métropole",
     "sourceUrl": "https://www.bordeaux-metropole.fr/actualites/prix-coup-coeur-ess-2026-decouvrez-laureats",
     "body": [
-      "A plank, a tile, a crate of vegetables: this year’s winners start from what others leave behind. A jury chose three projects out of 37, and each receives €5,000, <a href=\"https://www.bordeaux-metropole.fr/actualites/prix-coup-coeur-ess-2026-decouvrez-laureats\">Bordeaux Métropole announced</a>.",
+      "A plank, a tile, a crate of vegetables: this year’s winners start from simple things. A jury chose three projects out of 37, and each receives €5,000, <a href=\"https://www.bordeaux-metropole.fr/actualites/prix-coup-coeur-ess-2026-decouvrez-laureats\">Bordeaux Métropole announced</a>.",
       "In Bordeaux, the association Réembois collects used wood, tracks where it comes from and sells it, so that it is easier to build with.",
       "In Lormont, La Matériauthèque Ressources gathers unused new building materials such as floor coverings, wall coverings and bathroom fittings. It sells them at half price, on site and online.",
-      "In Mérignac, the Conserverie Mobile et Solidaire supports local organic growers and makes preserves, and teaches healthy cooking, mostly to young people and people on low incomes. A special mention goes to La Station Service, a planned meeting place around classic cars in Saint-Médard-en-Jalles."
+      "In Mérignac, the Conserverie Mobile et Solidaire supports local organic growers makes healthy preserves and raises awareness about food, especially among young people and people in difficulty. A special jury prize, without funding, goes to La Station Service, a planned meeting place around classic cars and motorcycles in Saint-Médard-en-Jalles."
     ],
     "takeaways": [
       "Three winners out of 37 applications.",
@@ -449,13 +449,13 @@
     ],
     "fr": {
       "title": "Bois sauvé, carrelage à moitié prix et conserves solidaires : les lauréats du prix ESS de Bordeaux",
-      "excerpt": "Trois projets locaux reçoivent chacun 5 000 €. Tous donnent une seconde vie à ce qui serait perdu.",
+      "excerpt": "Trois projets locaux reçoivent chacun 5 000 €. Ils travaillent avec du bois déjà utilisé, des matériaux neufs inutilisés et des légumes bio locaux.",
       "imageAlt": "Des cagettes en bois collectées pour le recyclage à Berlin, et non à Bordeaux, en mai 2024",
       "body": [
-        "Une planche, un carreau, une cagette de légumes : les lauréats de l’année partent de ce que d’autres laissent. Un jury a retenu trois projets sur 37, qui reçoivent chacun 5 000 €, <a href=\"https://www.bordeaux-metropole.fr/actualites/prix-coup-coeur-ess-2026-decouvrez-laureats\">annonce Bordeaux Métropole</a>.",
+        "Une planche, un carreau, une cagette de légumes : les lauréats de l’année partent de choses simples. Un jury a retenu trois projets sur 37, qui reçoivent chacun 5 000 €, <a href=\"https://www.bordeaux-metropole.fr/actualites/prix-coup-coeur-ess-2026-decouvrez-laureats\">annonce Bordeaux Métropole</a>.",
         "À Bordeaux, l’association Réembois collecte du bois déjà utilisé, suit son origine et le revend, pour qu’il soit plus facile de construire avec.",
         "À Lormont, La Matériauthèque Ressources récupère des matériaux neufs inutilisés : revêtements de sol, revêtements muraux, sanitaires. Elle les revend à moitié prix, sur place et en ligne.",
-        "À Mérignac, la Conserverie Mobile et Solidaire soutient des maraîchers bio locaux, fabrique des conserves et enseigne une cuisine saine, surtout aux jeunes et aux personnes en situation précaire. Une mention spéciale va à La Station Service, un futur lieu de rencontre autour des voitures anciennes à Saint-Médard-en-Jalles."
+        "À Mérignac, la Conserverie Mobile et Solidaire soutient des maraîchers bio locaux, fabrique des conserves saines et sensibilise à l’alimentation, en particulier les jeunes et les personnes en situation de précarité. Un prix spécial du jury, sans financement, va à La Station Service, un futur lieu de rencontre autour des voitures et motos anciennes à Saint-Médard-en-Jalles."
       ],
       "takeaways": [
         "Trois lauréats sur 37 candidatures.",
@@ -529,7 +529,7 @@
       "Engineers have a new employer to look at in Bordeaux. Orano, the French nuclear fuel group, opened its engineering offices in the Les Cimes building on September 21, <a href=\"https://www.bougerabordeaux.com/actu/news/orano-bordeaux-bureaux-ingenierie-recrutements-2026/\">Bouger à Bordeaux reports</a>.",
       "About 90 people work there, and the group hopes for nearly 300 by 2028. That number is a goal, not a promise.",
       "In September, more than 50 jobs were open, mostly for engineers and design draughtspeople, both beginners and experienced. The fields go from calculation to civil engineering. Openings change, so check the group’s careers page before you apply.",
-      "The Bordeaux team works on the design of new treatment and recycling facilities for used nuclear fuel at La Hague, in Normandy. The work in Bordeaux is office engineering only."
+      "Since 2025 the Bordeaux team has worked on “Aval du futur”, a programme to renew the group’s treatment and recycling facilities at La Hague, in Normandy. In Bordeaux the equipment is designed and calculated; it will be used elsewhere."
     ],
     "takeaways": [
       "About 90 people today, a goal of nearly 300 by 2028.",
@@ -548,7 +548,7 @@
         "Les ingénieurs ont un nouvel employeur à regarder à Bordeaux. Orano, le groupe français du combustible nucléaire, a inauguré ses bureaux d’ingénierie dans l’immeuble Les Cimes le 21 septembre, <a href=\"https://www.bougerabordeaux.com/actu/news/orano-bordeaux-bureaux-ingenierie-recrutements-2026/\">rapporte Bouger à Bordeaux</a>.",
         "Environ 90 personnes y travaillent, et le groupe espère approcher les 300 en 2028. Ce chiffre est un objectif, pas une promesse.",
         "En septembre, plus de 50 postes étaient ouverts, surtout pour des ingénieurs et des projeteurs, débutants ou expérimentés. Les métiers vont du calcul au génie civil. Les offres évoluent : consultez la page de recrutement du groupe avant de postuler.",
-        "L’équipe bordelaise participe à la conception des futures installations de traitement et de recyclage du combustible usé à La Hague, en Normandie. À Bordeaux, il s’agit uniquement d’études."
+        "Depuis 2025, l’équipe bordelaise participe à « Aval du futur », un programme de renouvellement des installations de traitement et de recyclage du groupe à La Hague, en Normandie. À Bordeaux, on conçoit et on calcule des équipements qui seront utilisés ailleurs."
       ],
       "takeaways": [
         "Environ 90 personnes aujourd’hui, un objectif de près de 300 en 2028.",
@@ -852,9 +852,9 @@
     "sourceUrl": "https://www.bordeaux.fr/agenda/tremblez-tremblez-les-sorcieres-sont-parmi-nous",
     "body": [
       "In 1609, King Henri IV ordered an inquiry into witchcraft in the Basque Country, and it set out from the parliament in Bordeaux. That is where <a href=\"https://www.bordeaux.fr/agenda/tremblez-tremblez-les-sorcieres-sont-parmi-nous\">the Musée d’Aquitaine’s exhibition</a> begins.",
-      "“Tremblez, tremblez ! Les sorcières sont parmi nous” brings together more than 250 pieces: engravings, manuscripts, sculptures, magical objects, photographs and works by artists of today. They come from 25 lenders, and some have never been shown in Bordeaux.",
-      "The visit separates history from legend. Most of the accused in 1609 were women, and the great trials in Western Europe took place between 1560 and 1630.",
-      "The city lists the exhibition until May 23, 2027. It is free on the first Sunday of the month, like the other municipal museums."
+      "“Tremblez, tremblez ! Les sorcières sont parmi nous” brings together more than 250 pieces: engravings, manuscripts, sculptures, magical objects, photographs and works by artists of today. They come from 25 public and private lenders.",
+      "The victims of these hasty judgments were above all women, the museum’s presentation says. Many witchcraft trials were held across Western Europe between 1560 and 1630.",
+      "The city lists the exhibition until May 23, 2027. Like the other municipal museums, it is <a href=\"https://www.bordeaux.fr/agenda/musees-de-bordeaux-gratuits-le-1er-dimanche-du-mois\">free on the first Sunday of the month</a>, except in July and August."
     ],
     "takeaways": [
       "Until May 23, 2027.",
@@ -870,9 +870,9 @@
       "imageAlt": "Le musée d’Aquitaine, cours Pasteur à Bordeaux, en 2009",
       "body": [
         "En 1609, Henri IV ordonne une enquête sur la sorcellerie au Pays basque, et elle part du parlement de Bordeaux. C’est là que commence <a href=\"https://www.bordeaux.fr/agenda/tremblez-tremblez-les-sorcieres-sont-parmi-nous\">l’exposition du musée d’Aquitaine</a>.",
-        "« Tremblez, tremblez ! Les sorcières sont parmi nous » réunit plus de 250 pièces : gravures, manuscrits, sculptures, objets magiques, photographies et créations d’aujourd’hui. Elles viennent de 25 prêteurs, et certaines n’avaient jamais été montrées à Bordeaux.",
-        "Le parcours sépare l’histoire de la légende. En 1609, la plupart des accusés étaient des femmes, et les grands procès d’Europe occidentale ont eu lieu entre 1560 et 1630.",
-        "La Ville annonce l’exposition jusqu’au 23 mai 2027. L’entrée est gratuite le premier dimanche du mois, comme dans les autres musées municipaux."
+        "« Tremblez, tremblez ! Les sorcières sont parmi nous » réunit plus de 250 pièces : gravures, manuscrits, sculptures, objets magiques, photographies et créations d’aujourd’hui. Elles viennent de 25 prêteurs, publics et privés.",
+        "Les victimes de ces jugements expéditifs sont surtout des femmes, rappelle la présentation. De nombreux procès en sorcellerie ont eu lieu dans toute l’Europe occidentale entre 1560 et 1630.",
+        "La Ville annonce l’exposition jusqu’au 23 mai 2027. Comme dans les autres musées municipaux, l’entrée est <a href=\"https://www.bordeaux.fr/agenda/musees-de-bordeaux-gratuits-le-1er-dimanche-du-mois\">gratuite le premier dimanche du mois</a>, sauf en juillet et août."
       ],
       "takeaways": [
         "Jusqu’au 23 mai 2027.",
@@ -899,7 +899,7 @@
     "body": [
       "The first Sunday of the year is a good day for a museum. On January 3, <a href=\"https://www.bordeaux.fr/agenda/musees-de-bordeaux-gratuits-le-1er-dimanche-du-mois\">the municipal museums</a> are free from 11am to 6pm, for the permanent collections and the temporary exhibitions.",
       "The offer covers the Capc for contemporary art, the Musée d’Aquitaine for history, the Musée des Beaux-Arts, the MADD for decorative arts and design, the Muséum for natural history, and the greenhouses and exhibition rooms of the Botanic Garden.",
-      "January 3 is also the last day of “Miaou !”, an exhibition about cats at the Muséum.",
+      "January 3 is also <a href=\"https://www.bordeaux-tourisme.com/agenda/exposition-participative-miaou-au-museum-bordeaux\">the last day of “Miaou !”</a>, an exhibition about cats at the Muséum.",
       "If you miss it, the next free Sundays are February 7, March 7, April 4, May 2 and June 6. There are none in July and August. The Cité du Vin and the Bassins des Lumières are not on the city’s list."
     ],
     "takeaways": [
@@ -918,7 +918,7 @@
       "body": [
         "Le premier dimanche de l’année se prête bien à une visite. Le 3 janvier, <a href=\"https://www.bordeaux.fr/agenda/musees-de-bordeaux-gratuits-le-1er-dimanche-du-mois\">les musées municipaux</a> sont gratuits de 11h à 18h, pour les collections permanentes et les expositions temporaires.",
         "Sont concernés le Capc pour l’art contemporain, le musée d’Aquitaine pour l’histoire, le musée des Beaux-Arts, le MADD pour les arts décoratifs et le design, le Muséum pour les sciences naturelles, ainsi que les serres et salles d’exposition du Jardin botanique.",
-        "Le 3 janvier est aussi le dernier jour de « Miaou ! », l’exposition du Muséum sur les chats.",
+        "Le 3 janvier est aussi <a href=\"https://www.bordeaux-tourisme.com/agenda/exposition-participative-miaou-au-museum-bordeaux\">le dernier jour de « Miaou ! »</a>, l’exposition du Muséum sur les chats.",
         "Si vous le manquez, les prochains dimanches gratuits sont les 7 février, 7 mars, 4 avril, 2 mai et 6 juin. Il n’y en a pas en juillet et en août. La Cité du Vin et les Bassins des Lumières ne figurent pas dans la liste de la Ville."
       ],
       "takeaways": [
