@@ -41,6 +41,9 @@
       ad_user_data: "denied",
       ad_personalization: "denied"
     });
+    // With "set", not in "config": Google's script ignores cookie settings given there and
+    // would write its cookies for all of bafwire.com, where refusing could not delete them.
+    window.gtag("set", { cookie_domain: location.hostname, cookie_expires: THIRTEEN_MONTHS, cookie_update: false, cookie_flags: "SameSite=Lax;Secure" });
     if (gtmId) {
       // Tag Manager wins over a direct GA4 ID, so visits are never counted twice.
       // The gtm.js event is what fires the container's page view triggers.
@@ -48,7 +51,7 @@
       addScript(`https://www.googletagmanager.com/gtm.js?id=${encodeURIComponent(gtmId)}`);
     } else {
       window.gtag("js", new Date());
-      window.gtag("config", ga4Id, { cookie_domain: location.hostname, cookie_expires: THIRTEEN_MONTHS, cookie_update: false, cookie_flags: "SameSite=Lax;Secure" });
+      window.gtag("config", ga4Id);
       addScript(`https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(ga4Id)}`);
     }
   }
@@ -111,6 +114,9 @@
       rejectBtn.focus({ preventScroll: true });
     });
   }
+
+  // Google's script can write a cookie again while the page closes after a refusal
+  if (!hasConsent()) deleteAnalyticsCookies();
 
   const domReady = new Promise(done => {
     if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", done);

@@ -37,5 +37,5 @@ The Resend plan's sending limits are shared with bafwire.com, because both use t
 2. Keep Cloudflare Access off for workers.dev, because Owner Studio on bordeaux.bafwire.com calls that address.
 
 ## Left out on purpose
-- Analytics and the main site's IDs. To add statistics later, make a new ID for this site, update `privacy.html`, then enter the ID in Owner Studio → Site settings.
+- The main site's Analytics ID. This site has its own (`data/analytics.json`, also in Owner Studio → Site settings). `privacy.html` describes Google Analytics: change it before changing the tool.
 - Owner Studio has no route that lists emails or contacts.

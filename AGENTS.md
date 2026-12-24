@@ -53,7 +53,7 @@ Good first sources: bordeaux.fr (agenda, le-mag), bordeaux-metropole.fr, infotbm
 | Story pages and sitemaps | `scripts/build_pages.py` writes `news/`, `fr/news/` and both sitemaps. Cloudflare runs it on every deploy. Never edit those files by hand. |
 | Explained terms, running topics | `data/glossary.json` (`match` is a regular expression, `fr` holds the French text), `data/topics.json` |
 | Labelled ads | `data/ads.json`: `headerSponsor`, `inFeed`, `articleModal`. Leave a slot out to hide it. |
-| Statistics | `analytics.js`, `data/analytics.json`. Off. With an ID, visitors are asked first. Never use bafwire.com's IDs. |
+| Statistics | `analytics.js`, `data/analytics.json`. Google Analytics with this site's own ID (`G-JC48FYY1T6`); loads only after the reader accepts. Never use bafwire.com's IDs. Do not also fill in the Tag Manager ID: `GTM-KQFS4JLF` feeds the same property, but would miss our own events. |
 | Owner Studio at /owner | `owner.html`, `owner.js`, `owner-editor.js`, `owner-photos.js`, `owner*.css` |
 | Server | `worker/worker.js` (sign-in, settings), `studio.js` (team, drafts, approval, photos, publishing), `newsletter.js`, `sanitize.js` (cleans every saved story; a new story field must be added there) |
 | Cloudflare | `wrangler.jsonc`, `.assetsignore` (files that must not be public), `_headers` (list every new page in it) |
