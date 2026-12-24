@@ -1,7 +1,7 @@
 # Bafwire Bordeaux: map for AI agents
 
-Local news site for Bordeaux, planned for https://bordeaux.bafwire.com, in **English and French**. The code comes from the Dubai edition (repo `Bafwire_Dubai`), which has the bafwire.com design. The sites share no storage or secrets. Publisher: a French business.
-Plain HTML + CSS + vanilla JS, no framework. Stories live in `data/articles.json`. One Cloudflare Worker (`bafwire-bordeaux`) serves the site and the Owner Studio API. Going live: `docs/setup.md`.
+Local news site for Bordeaux, live since Dec 24, 2026 at https://bordeaux.bafwire.com, in **English and French**. The code comes from the Dubai edition (repo `Bafwire_Dubai`), which has the bafwire.com design. The sites share no storage or secrets. Publisher: a French business.
+Plain HTML + CSS + vanilla JS, no framework. Stories live in `data/articles.json`. One Cloudflare Worker (`bafwire-bordeaux`) serves the site and the Owner Studio API. What the owner sets up on Cloudflare: `docs/setup.md`.
 
 ## Use few tokens (owner's rule)
 The site grows every day; the cost of a day's work must not.
@@ -70,7 +70,7 @@ Section names and source labels exist in six places: `app.js`, `scripts/build_pa
 ## Newsletter
 - English only for now. Subscribers are in this Worker's KV (`subscriber:<email>`), never in Resend's contacts, which bafwire.com uses. Never touch bafwire.com's newsletter, and never add a route that lists addresses or the mail service's emails.
 - Sign-up takes effect at once and sends a welcome email with an unsubscribe link. Unsubscribing deletes the address.
-- An edition holds up to 8 stories of the last 8 days that no edition carried yet, without `partner` stories. The owner sends it, or switches on automatic sending (off by default, 06:00 UTC).
+- An edition holds up to 8 stories of the last 8 days that no edition carried yet, without `partner` stories. The owner sends it. No daily timer: a sixth one in the Cloudflare account makes the deploy fail (free plan), so the automatic switch is hidden. How to add it back: `docs/setup.md`.
 - The sign-up forms stay hidden until the three secrets are set (`/api/newsletter/status`). Never send to real people while testing: use the dev server.
 
 ## Design

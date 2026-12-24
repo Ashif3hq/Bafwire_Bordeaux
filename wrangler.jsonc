@@ -23,8 +23,8 @@
   "workers_dev": true,
   // Public address. The first deploy connects it (bafwire.com must be in the same Cloudflare account)
   "routes": [{ "pattern": "bordeaux.bafwire.com", "custom_domain": true }],
-  // Newsletter: every day at 06:00 UTC, 8:00 in Bordeaux in summer and 7:00 in winter. Sends nothing until the owner switches it on.
-  "triggers": { "crons": ["0 6 * * *"] },
+  // No daily timer for the newsletter: Cloudflare's free plan allows 5 per account, and the other sites use them.
+  // To add it back, see "Automatic newsletter" in docs/setup.md
   // No id: the first deploy creates the storage and keeps it linked to this Worker
   "kv_namespaces": [{ "binding": "STUDIO_KV" }],
   "vars": {

@@ -21,7 +21,12 @@ Check in `wrangler.jsonc`: `OWNER_EMAIL` is the address that signs in as owner. 
 4. Publish a small correction, to test the GitHub token.
 
 ## Newsletter
-It needs nothing beyond the three secrets above. Once they are set, the sign-up form appears on the site by itself. In Owner Studio → Newsletter: send a test to yourself, then send, or switch on automatic sending every morning (8:00 in summer, 7:00 in winter).
+It needs nothing beyond the three secrets above. Once they are set, the sign-up form appears on the site by itself. In Owner Studio → Newsletter: send a test to yourself, then send.
+
+### Automatic newsletter
+Off for now. It needs a daily timer (Cron Trigger), and Cloudflare's free plan allows 5 per account. The deploy fails when there are more. After a timer has been freed on another Worker, or with the Workers Paid plan:
+1. In `wrangler.jsonc`, add `"triggers": { "crons": ["0 6 * * *"] },` (06:00 UTC: 8:00 in summer, 7:00 in winter).
+2. In `owner.html`, remove `hidden` from the “Every morning” card. Then switch it on in Owner Studio.
 
 The Resend plan's sending limits are shared with bafwire.com, because both use the same Resend account. Check them before the list grows.
 
