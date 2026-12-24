@@ -1,6 +1,6 @@
 # Bafwire Bordeaux
 
-News site for Bordeaux, planned for https://bordeaux.bafwire.com. Plain HTML, CSS and JavaScript, served by one Cloudflare Worker.
+News site for Bordeaux, at https://bordeaux.bafwire.com. Plain HTML, CSS and JavaScript, served by one Cloudflare Worker.
 
 - Preview: `node worker/dev-server.mjs`, then http://localhost:8787
 - Going live: [docs/setup.md](docs/setup.md)
