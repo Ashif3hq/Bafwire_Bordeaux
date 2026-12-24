@@ -48,6 +48,7 @@ Good first sources: bordeaux.fr (agenda, le-mag), bordeaux-metropole.fr, infotbm
 | A word of the interface | English: where it is used. French: `i18n.js`, between `/*FR*/` and `/*END*/` (pure JSON, English text as key; `scripts/build_pages.py` reads it too). |
 | How the language is chosen | `i18n.js`: `/fr/` address, then the EN/FR button (`bordeaux_lang`), then the browser's languages, then English. In code use `T("English text")` and `fmtDate()`. |
 | Front page, sections, search, saved list, reader | `index.html`, `app.js`, `styles.css` |
+| Christmas touch (front page) | `holiday.js`: holly on the logo, one greeting line. Stops by itself on the date in `ENDS`; after that it can be deleted with its script tag in `index.html`. |
 | About, privacy, legal, advertise | `about.html`, `privacy.html`, `legal.html`, `advertise.html`: one `data-l="en"` and one `data-l="fr"` block each; change both. New localStorage keys go in `privacy.html`. |
 | Story pages and sitemaps | `scripts/build_pages.py` writes `news/`, `fr/news/` and both sitemaps. Cloudflare runs it on every deploy. Never edit those files by hand. |
 | Explained terms, running topics | `data/glossary.json` (`match` is a regular expression, `fr` holds the French text), `data/topics.json` |

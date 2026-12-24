@@ -155,7 +155,9 @@ const FR_TEXT = /*FR*/{
   "Advertise here": "Votre publicité ici",
   "Your business, in front of Bordeaux": "Votre entreprise, sous les yeux de Bordeaux",
   "This space is for local shops, services and events. One clear message, always labelled.": "Cet espace est réservé aux commerces, services et événements locaux. Un message clair, toujours signalé.",
-  "How it works": "Comment ça marche"
+  "How it works": "Comment ça marche",
+  "Merry Christmas and a happy New Year": "Joyeux Noël et bonne année",
+  "from Bafwire Bordeaux": "de la part de Bafwire Bordeaux"
 }/*END*/;
 
 const LANG = (() => {
