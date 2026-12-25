@@ -1,6 +1,62 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://bordeaux.bafwire.com/news/bordeaux-christmas-market-last-weekend-2026</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26</news:publication_date>
+      <news:title>Last weekend for Bordeaux’s Christmas market: it closes on Sunday</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/news/girondins-chaban-delmas-30310-fans</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26</news:publication_date>
+      <news:title>30,310 fans for a sixth-division match: the Girondins’ night back at Chaban-Delmas</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/news/hyprspace-baguette-one-rocket-le-haillan</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26</news:publication_date>
+      <news:title>Baguette One: a rocket made near Bordeaux prepares to fly from the Landes in 2027</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/news/sonarela-mozart-theatre-femina-bordeaux</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26</news:publication_date>
+      <news:title>Mozart in light and live music: Sonarela is at the Théâtre Femina until January 3</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/news/je-releve-le-defi-youth-projects-2027</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26</news:publication_date>
+      <news:title>Aged 11 to 25 with an idea for Bordeaux? The city can help pay for it</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/news/university-bordeaux-open-days-parcoursup-2027</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26</news:publication_date>
+      <news:title>Choosing a degree in Bordeaux: open days and Parcoursup dates for early 2027</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/news/bordeaux-labs-recycle-acetone-less-plastic</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26</news:publication_date>
+      <news:title>162 litres of acetone saved: how Bordeaux’s labs try to waste less</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://bordeaux.bafwire.com/news/eiffel-tower-christmas-eve-paris-2026</loc>
     <news:news>
       <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
@@ -174,6 +230,62 @@
       <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-24</news:publication_date>
       <news:title>Why Bordeaux is called the Port of the Moon</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/fr/news/bordeaux-christmas-market-last-weekend-2026</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-26</news:publication_date>
+      <news:title>Dernier week-end pour le marché de Noël de Bordeaux : il ferme dimanche</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/fr/news/girondins-chaban-delmas-30310-fans</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-26</news:publication_date>
+      <news:title>30 310 spectateurs en sixième division : la soirée des Girondins de retour à Chaban-Delmas</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/fr/news/hyprspace-baguette-one-rocket-le-haillan</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-26</news:publication_date>
+      <news:title>Baguette One : une fusée conçue près de Bordeaux se prépare à décoller des Landes en 2027</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/fr/news/sonarela-mozart-theatre-femina-bordeaux</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-26</news:publication_date>
+      <news:title>Mozart en lumière et en musique : Sonarela est au Théâtre Femina jusqu’au 3 janvier</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/fr/news/je-releve-le-defi-youth-projects-2027</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-26</news:publication_date>
+      <news:title>Entre 11 et 25 ans, une idée pour Bordeaux ? La Ville peut aider à la financer</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/fr/news/university-bordeaux-open-days-parcoursup-2027</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-26</news:publication_date>
+      <news:title>Choisir ses études à Bordeaux : portes ouvertes et dates Parcoursup du début 2027</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/fr/news/bordeaux-labs-recycle-acetone-less-plastic</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-26</news:publication_date>
+      <news:title>162 litres d’acétone récupérés : comment les labos bordelais essaient de moins gaspiller</news:title>
     </news:news>
   </url>
   <url>
