@@ -48,6 +48,7 @@ Good first sources: bordeaux.fr (agenda, le-mag), bordeaux-metropole.fr, infotbm
 | A word of the interface | English: where it is used. French: `i18n.js`, between `/*FR*/` and `/*END*/` (pure JSON, English text as key; `scripts/build_pages.py` reads it too). |
 | How the language is chosen | `i18n.js`: `/fr/` address, then the EN/FR button (`bordeaux_lang`), then the browser's languages, then English. In code use `T("English text")` and `fmtDate()`. |
 | Front page, sections, search, saved list, reader | `index.html`, `app.js`, `styles.css` |
+| Links to the other editions (footer row) | `class="editions"` in `index.html`, the four text pages and `footer_html()` in `scripts/build_pages.py`. A new edition goes in all six. |
 | Christmas touch (front page) | `holiday.js`: holly on the logo, one greeting line. Stops by itself on the date in `ENDS`; after that it can be deleted with its script tag in `index.html`. |
 | About, privacy, legal, advertise | `about.html`, `privacy.html`, `legal.html`, `advertise.html`: one `data-l="en"` and one `data-l="fr"` block each; change both. New localStorage keys go in `privacy.html`. |
 | Story pages and sitemaps | `scripts/build_pages.py` writes `news/`, `fr/news/` and both sitemaps. Cloudflare runs it on every deploy. Never edit those files by hand. |
@@ -75,7 +76,7 @@ Section names and source labels exist in six places: `app.js`, `scripts/build_pa
 - The sign-up forms stay hidden until the three secrets are set (`/api/newsletter/status`). Never send to real people while testing: use the dev server.
 
 ## Design
-White paper, black ink, hairline rules, large serif headlines, short gold rules; colour only for section labels. No glows, emoji or pill buttons. French emblem: blue “f”, a tricolour cockade as the full stop, a small flag strip under “Bordeaux” (`--fr-*` in `styles.css` and `owner.css`). `brand/`, `favicon.svg` and `assets/icons/` hold the image versions. Ads always carry a label. Check 1366px and 390px, light and dark, English and French.
+Front-page lead photo: in light mode it stands beside the text, uncovered (a white wash looks foggy); in dark mode it fills the background. White paper, black ink, hairline rules, large serif headlines, short gold rules; colour only for section labels. No glows, emoji or pill buttons. French emblem: blue “f”, a tricolour cockade as the full stop, a small flag strip under “Bordeaux” (`--fr-*` in `styles.css` and `owner.css`). `brand/`, `favicon.svg` and `assets/icons/` hold the image versions. Ads always carry a label. Check 1366px and 390px, light and dark, English and French.
 
 ## Run and test
 - Site and Owner Studio: `node worker/dev-server.mjs`, then http://localhost:8787 and /owner. Everything is pretend; sign-in codes are printed.
