@@ -54,7 +54,7 @@ Good first sources: bordeaux.fr (agenda, le-mag), bordeaux-metropole.fr, infotbm
 | Story pages and sitemaps | `scripts/build_pages.py` writes `news/`, `fr/news/` and both sitemaps. Cloudflare runs it on every deploy. Never edit those files by hand. |
 | Explained terms, running topics | `data/glossary.json` (`match` is a regular expression, `fr` holds the French text), `data/topics.json` |
 | Labelled ads | `data/ads.json`: `headerSponsor`, `inFeed`, `articleModal`. Leave a slot out to hide it. |
-| Advertising request form | `advertise.html` (`#request`), `advertise.js`, `worker/adrequest.js`. Emails each request to `ADS_EMAIL` (in `wrangler.jsonc`); stored nowhere. Never show that address on the site. |
+| Advertising request form | `advertise.html` (`#request`), `advertise.js`, `worker/adrequest.js`. Emails each request to `ADS_EMAIL` (in `wrangler.jsonc`); stored nowhere. `i18n.js` adds the page and spot (`data-ad-spot`) to every link to the form; the names of the spots are in `adrequest.js`. Never show that address on the site. |
 | Statistics | `analytics.js`, `data/analytics.json`. Google Analytics with this site's own ID (`G-JC48FYY1T6`); loads only after the reader accepts. Never use bafwire.com's IDs. Do not also fill in the Tag Manager ID: `GTM-KQFS4JLF` feeds the same property, but would miss our own events. |
 | Owner Studio at /owner | `owner.html`, `owner.js`, `owner-editor.js`, `owner-photos.js`, `owner*.css` |
 | Server | `worker/worker.js` (sign-in, settings), `studio.js` (team, drafts, approval, photos, publishing), `newsletter.js`, `sanitize.js` (cleans every saved story; a new story field must be added there) |

@@ -155,6 +155,7 @@ const FR_TEXT = /*FR*/{
   "Archive": "Archives",
   "All <em>stories</em>": "Tous les <em>articles</em>",
   "Every story published on Bafwire Bordeaux: news, business, jobs and visas, events, culture, science and technology.": "Tous les articles de Bafwire Bordeaux : actualités, économie, emploi et visas, sorties, culture, sciences et technologies.",
+  "Would you like your business to appear here?": "Vous aimeriez voir votre entreprise ici ?",
   "Request an advertisement": "Demander une publicité",
   "Tell us what you would like to promote. Sending this form is free and commits you to nothing.": "Dites-nous ce que vous souhaitez promouvoir. L’envoi de ce formulaire est gratuit et ne vous engage à rien.",
   "Your name": "Votre nom",
@@ -259,3 +260,16 @@ document.addEventListener("click", e => {
   if (next === "en" && location.pathname.startsWith("/fr/")) location.assign(location.pathname.slice(3) + location.hash);
   else location.reload();
 });
+
+/* Links to the advertising form carry the page and the spot they were pressed on (worker/adrequest.js puts
+   both in the email). A page without its own address, such as a section, is written as "/#section/news". */
+["click", "auxclick", "contextmenu"].forEach(type => document.addEventListener(type, e => {
+  const link = e.target.closest("a[href]");
+  if (!link || location.pathname.startsWith("/advertise") || !/^\/advertise(\.html)?$/.test(new URL(link.href).pathname)) return;
+  const url = new URL(link.href);
+  const section = location.pathname === "/" && document.querySelector("#categoryTabs .active")?.dataset.category;
+  url.pathname = "/advertise";
+  url.searchParams.set("from", location.pathname + (section && section !== "all" ? `#section/${section}` : ""));
+  url.searchParams.set("spot", link.closest("footer") ? "footer" : link.dataset.adSpot || link.dataset.adSlot || "page");
+  link.href = url.href;
+}, true));

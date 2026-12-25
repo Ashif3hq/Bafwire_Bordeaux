@@ -1,4 +1,12 @@
 /* The request form on /advertise. worker/adrequest.js emails it to ADS_EMAIL. */
+// Where the visitor pressed the link (added to it by i18n.js), else the page of ours they came from
+const AD_ORIGIN = (() => {
+  const params = new URLSearchParams(location.search);
+  if (params.get("from")) return { from: params.get("from"), spot: params.get("spot") || "" };
+  const before = document.referrer && new URL(document.referrer);
+  return before && before.origin === location.origin && !before.pathname.startsWith("/advertise") ? { from: before.pathname, spot: "" } : {};
+})();
+
 document.getElementById("adForm").addEventListener("submit", async e => {
   e.preventDefault();
   const form = e.target;
@@ -13,7 +21,7 @@ document.getElementById("adForm").addEventListener("submit", async e => {
     const res = await fetch("/api/advertise", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ ...Object.fromEntries(new FormData(form)), lang: LANG })
+      body: JSON.stringify({ ...Object.fromEntries(new FormData(form)), ...AD_ORIGIN, lang: LANG })
     });
     const data = await res.json().catch(() => ({}));
     if (data.ok) {

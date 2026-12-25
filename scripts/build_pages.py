@@ -448,6 +448,7 @@ def story_page(a, stories):
         <div class="modal-prose">{paras}</div>
         {topic}
         <p class="reader-source">{source}{evidence}</p>
+        <p class="ad-invite"><span>{T("Would you like your business to appear here?")}</span> <a href="/advertise#request" data-ad-spot="story">{T("Request an advertisement")}</a></p>
       </div>
     </article>
     <section class="reader-related" aria-labelledby="relatedHeading">

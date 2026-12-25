@@ -7,10 +7,24 @@ const PLACES = {
   story: "End-of-story unit",
   partner: "Partner story"
 };
+const SPOTS = {
+  sidebar: "the “Advertise here” box beside the stories",
+  article: "the advertisement at the end of the story",
+  story: "the “Request an advertisement” link at the end of the story",
+  footer: "the “Advertise” link at the bottom of the page"
+};
 const MAX_PER_DAY = 40; // all visitors together: the mail service's daily limit also carries the sign-in codes
 
 const line = (v, max) => (typeof v === "string" ? v : "").replace(/[\p{Cc}\p{Zl}\p{Zp}\s]+/gu, " ").trim().slice(0, max);
 const text = (v, max) => (typeof v === "string" ? v : "").replace(/\r\n?/g, "\n").replace(/[^\P{Cc}\n\t]/gu, "").trim().slice(0, max);
+
+/* The page and spot the visitor came from. The browser sends both, so only our own kind of address is accepted. */
+function origin(body, h) {
+  const from = typeof body.from === "string" && /^\/(?!\/)[a-z0-9/_.-]{0,200}(#section\/[a-z]{1,20})?$/i.test(body.from) ? body.from : "";
+  if (!from) return "Not known (the form was opened directly)";
+  const page = h.SITE_URL + from;
+  return Object.hasOwn(SPOTS, body.spot) ? `${page} (${SPOTS[body.spot]})` : page;
+}
 
 export async function handleAdRequest(request, env, h) {
   const fail = (status, error, message) => h.json({ ok: false, error, message }, status);
@@ -35,6 +49,8 @@ export async function handleAdRequest(request, env, h) {
 
   const business = line(body.business, 120);
   const rows = [
+    ["Website", "Bafwire Bordeaux"],
+    ["Came from", origin(body, h)],
     ["Name", name],
     ["Business", business],
     ["Email", email],
@@ -48,7 +64,7 @@ export async function handleAdRequest(request, env, h) {
     from: env.MAIL_FROM,
     to: [to],
     reply_to: email,
-    subject: `Advertising request: ${business || name}`,
+    subject: `Bafwire Bordeaux: advertising request from ${business || name}`,
     text: `${rows.map(([k, v]) => `${k}: ${v}`).join("\n")}\n\n${message}\n\n${foot}`,
     html: `<div style="max-width:600px;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:1.6;color:#141413;">
 <h1 style="font-family:Georgia,serif;font-size:24px;font-weight:400;">New advertising request</h1>

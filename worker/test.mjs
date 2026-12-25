@@ -313,7 +313,8 @@ test("advertising request: emailed to the owner, safe to open, limited per visit
   const mail = t.mails.at(-1);
   assert.deepEqual(mail.to, [OWNER]);
   assert.equal(mail.reply_to, "lea@example.com");
-  assert.equal(mail.subject, "Advertising request: Cave Bcc: x@example.com");
+  assert.equal(mail.subject, "Bafwire Bordeaux: advertising request from Cave Bcc: x@example.com");
+  assert.match(mail.text, /Came from: Not known/);
   assert.match(mail.html, /&lt;b&gt;Wine&lt;\/b&gt;\nin March/);
   assert.match(mail.text, /Placement: Sidebar box/);
 
@@ -323,9 +324,13 @@ test("advertising request: emailed to the owner, safe to open, limited per visit
   assert.equal(t.mails.length, start + 1);
 
   t.env.ADS_EMAIL = "ads@example.com";
-  await ask();
+  await ask({ from: "/fr/news/test-story", spot: "story" });
+  assert.match(t.mails.at(-1).text, /Came from: https:\/\/bordeaux\.bafwire\.com\/fr\/news\/test-story \(the “Request/);
   assert.deepEqual(t.mails.at(-1).to, ["ads@example.com"]);
-  for (let i = 0; i < 3; i++) await ask();
+  for (const from of ["//evil.example", "/a b<c>", 5]) {
+    await ask({ from });
+    assert.match(t.mails.at(-1).text, /Came from: Not known/);
+  }
   assert.equal((await ask()).status, 429);
   t.failMails = () => true;
   assert.equal((await ask({}, "2.2.2.2")).error, "email_failed");
