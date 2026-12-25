@@ -248,6 +248,13 @@ def footer_html():
     year = datetime.now(timezone.utc).year
     return f"""  <footer class="site-footer subpage-footer">
     <div class="container">
+      <nav class="editions" aria-label="{T("Our editions")}">
+        <strong>{T("Our editions")}</strong>
+        <a href="https://bafwire.com">{T("Global")}</a>
+        <a href="https://dubai.bafwire.com">{T("Dubai")}</a>
+        <a href="https://bahrain.bafwire.com">{T("Bahrain")}</a>
+        <a href="https://bordeaux.bafwire.com" aria-current="true">Bordeaux</a>
+      </nav>
       <div class="footer-bottom">
         <a href="/" class="footer-brand">Ba<i>f</i><b>wire</b><span>.</span><small>Bordeaux</small></a>
         <nav class="subpage-footer-links" aria-label="Site">
