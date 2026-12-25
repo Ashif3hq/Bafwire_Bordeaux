@@ -301,3 +301,32 @@ test("the first story can be published on an empty site", async () => {
   assert.equal((await t.call(t.owner, "POST", "/stories", { story: story() })).ok, true);
   assert.equal(t.articles().length, 1);
 });
+
+test("advertising request: emailed to the owner, safe to open, limited per visitor", async () => {
+  const t = await setup();
+  const start = t.mails.length;
+  const ask = async (over = {}, ip = "1.1.1.1") => {
+    const res = await worker.fetch(new Request("https://bordeaux.bafwire.com/api/advertise", { method: "POST", headers: { "cf-connecting-ip": ip }, body: JSON.stringify({ name: "Lea", business: "Cave\r\nBcc: x@example.com", email: "lea@example.com", place: "sidebar", message: "<b>Wine</b>\nin March", ...over }) }), t.env);
+    return { status: res.status, ...(await res.json()) };
+  };
+  assert.deepEqual(await ask(), { status: 200, ok: true });
+  const mail = t.mails.at(-1);
+  assert.deepEqual(mail.to, [OWNER]);
+  assert.equal(mail.reply_to, "lea@example.com");
+  assert.equal(mail.subject, "Advertising request: Cave Bcc: x@example.com");
+  assert.match(mail.html, /&lt;b&gt;Wine&lt;\/b&gt;\nin March/);
+  assert.match(mail.text, /Placement: Sidebar box/);
+
+  assert.equal((await ask({ email: "nope" })).error, "invalid_email");
+  assert.equal((await ask({ message: " " })).error, "missing");
+  assert.equal((await ask({ website: "spam" })).ok, true);
+  assert.equal(t.mails.length, start + 1);
+
+  t.env.ADS_EMAIL = "ads@example.com";
+  await ask();
+  assert.deepEqual(t.mails.at(-1).to, ["ads@example.com"]);
+  for (let i = 0; i < 3; i++) await ask();
+  assert.equal((await ask()).status, 429);
+  t.failMails = () => true;
+  assert.equal((await ask({}, "2.2.2.2")).error, "email_failed");
+});

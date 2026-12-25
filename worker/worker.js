@@ -2,12 +2,14 @@
 // Pages and files are static assets (see /wrangler.jsonc). Only /api/* and unknown addresses run this code.
 //
 // Bindings: ASSETS (the site), STUDIO_KV (sign-in codes, team, drafts, photos, newsletter subscribers)
-// Secrets:  TOKEN_SECRET (signs sessions), GITHUB_TOKEN (stories), RESEND_API_KEY (sign-in emails, newsletter)
+// Secrets:  TOKEN_SECRET (signs sessions), GITHUB_TOKEN (stories), RESEND_API_KEY (sign-in emails, newsletter, advertising requests),
+//           ADS_EMAIL (optional: where advertising requests go, instead of OWNER_EMAIL)
 // Vars:     OWNER_EMAIL, MAIL_FROM, GITHUB_REPO, GITHUB_BRANCH
 //
 // The newsletter (newsletter.js) is this site's own. No route may ever list emails or contacts from the mail service.
 
 import { handleStudio, findPerson, mayCall, mayPublish } from "./studio.js";
+import { handleAdRequest } from "./adrequest.js";
 import { handleNewsletter, handleNewsletterAdmin, runSchedule } from "./newsletter.js";
 
 const SITE_URL = "https://bordeaux.bafwire.com";
@@ -533,6 +535,7 @@ async function handle(request, env) {
 
   try {
     if (route === "/status" && request.method === "GET") return json({ ok: true, service: "bafwire-bordeaux" });
+    if (route === "/advertise" && request.method === "POST") return await handleAdRequest(request, env, newsletterTools);
     if (route.startsWith("/newsletter/")) {
       return (await handleNewsletter(request, env, route, newsletterTools)) || json({ ok: false, error: "not_found" }, 404);
     }
