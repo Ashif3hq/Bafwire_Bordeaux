@@ -76,7 +76,7 @@ Section names and source labels exist in six places: `app.js`, `scripts/build_pa
 - The sign-up forms stay hidden until the three secrets are set (`/api/newsletter/status`). Never send to real people while testing: use the dev server.
 
 ## Design
-Front-page lead photo: in light mode it stands beside the text, uncovered (a white wash looks foggy); in dark mode it fills the background. White paper, black ink, hairline rules, large serif headlines, short gold rules; colour only for section labels. No glows, emoji or pill buttons. French emblem: blue “f”, a tricolour cockade as the full stop, a small flag strip under “Bordeaux” (`--fr-*` in `styles.css` and `owner.css`). `brand/`, `favicon.svg` and `assets/icons/` hold the image versions. Ads always carry a label. Check 1366px and 390px, light and dark, English and French.
+Front-page lead photo blends into the page in both modes (the owner wants this look; do not separate photo and text). Light mode fades the photo itself with an eased mask (`--fade-side`, `--fade-foot`), because a white wash over all of it looks foggy. White paper, black ink, hairline rules, large serif headlines, short gold rules; colour only for section labels. No glows, emoji or pill buttons. French emblem: blue “f”, a tricolour cockade as the full stop, a small flag strip under “Bordeaux” (`--fr-*` in `styles.css` and `owner.css`). `brand/`, `favicon.svg` and `assets/icons/` hold the image versions. Ads always carry a label. Check 1366px and 390px, light and dark, English and French.
 
 ## Run and test
 - Site and Owner Studio: `node worker/dev-server.mjs`, then http://localhost:8787 and /owner. Everything is pretend; sign-in codes are printed.
