@@ -155,6 +155,27 @@ const FR_TEXT = /*FR*/{
   "Archive": "Archives",
   "All <em>stories</em>": "Tous les <em>articles</em>",
   "Every story published on Bafwire Bordeaux: news, business, jobs and visas, events, culture, science and technology.": "Tous les articles de Bafwire Bordeaux : actualités, économie, emploi et visas, sorties, culture, sciences et technologies.",
+  "Would you like your business to appear here?": "Vous aimeriez voir votre entreprise ici ?",
+  "Request an advertisement": "Demander une publicité",
+  "Tell us what you would like to promote. Sending this form is free and commits you to nothing.": "Dites-nous ce que vous souhaitez promouvoir. L’envoi de ce formulaire est gratuit et ne vous engage à rien.",
+  "Your name": "Votre nom",
+  "Business or organisation (optional)": "Entreprise ou organisation (facultatif)",
+  "Phone (optional)": "Téléphone (facultatif)",
+  "Where it would appear": "Emplacement souhaité",
+  "Not sure yet": "Je ne sais pas encore",
+  "Sponsor strip": "Bandeau sponsor",
+  "Sidebar box": "Encadré latéral",
+  "End-of-story unit": "Fin d’article",
+  "Partner story": "Article partenaire",
+  "When (optional)": "Dates (facultatif)",
+  "For example: two weeks in March": "Par exemple : deux semaines en mars",
+  "What you would like to promote": "Ce que vous souhaitez promouvoir",
+  "Send the request": "Envoyer la demande",
+  "We use these details only to answer you.": "Ces informations servent uniquement à vous répondre.",
+  "You can also write to": "Vous pouvez aussi écrire à",
+  "Thank you. Your request has been sent, and we will answer you by email.": "Merci. Votre demande est envoyée, et nous vous répondrons par e-mail.",
+  "Please fill in your name and your message.": "Indiquez votre nom et votre message.",
+  "Your request could not be sent. Please write to us by email instead.": "Votre demande n’a pas pu être envoyée. Écrivez-nous plutôt par e-mail.",
   "Advertise here": "Votre publicité ici",
   "Your business, in front of Bordeaux": "Votre entreprise, sous les yeux de Bordeaux",
   "This space is for local shops, services and events. One clear message, always labelled.": "Cet espace est réservé aux commerces, services et événements locaux. Un message clair, toujours signalé.",
@@ -239,3 +260,16 @@ document.addEventListener("click", e => {
   if (next === "en" && location.pathname.startsWith("/fr/")) location.assign(location.pathname.slice(3) + location.hash);
   else location.reload();
 });
+
+/* Links to the advertising form carry the page and the spot they were pressed on (worker/adrequest.js puts
+   both in the email). A page without its own address, such as a section, is written as "/#section/news". */
+["click", "auxclick", "contextmenu"].forEach(type => document.addEventListener(type, e => {
+  const link = e.target.closest("a[href]");
+  if (!link || location.pathname.startsWith("/advertise") || !/^\/advertise(\.html)?$/.test(new URL(link.href).pathname)) return;
+  const url = new URL(link.href);
+  const section = location.pathname === "/" && document.querySelector("#categoryTabs .active")?.dataset.category;
+  url.pathname = "/advertise";
+  url.searchParams.set("from", location.pathname + (section && section !== "all" ? `#section/${section}` : ""));
+  url.searchParams.set("spot", link.closest("footer") ? "footer" : link.dataset.adSpot || link.dataset.adSlot || "page");
+  link.href = url.href;
+}, true));

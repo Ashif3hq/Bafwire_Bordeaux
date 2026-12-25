@@ -12,6 +12,8 @@ The code is ready. These things live outside the repository and only the owner c
 
 The first deploy makes the KV storage (`STUDIO_KV`) by itself and puts the site on https://bordeaux.bafwire.com. To look at it on the workers.dev address first, remove the `routes` line in `wrangler.jsonc` before the first deploy and put it back when you are ready.
 
+`ADS_EMAIL` in `wrangler.jsonc` is the address that gets the advertising requests from `/advertise`.
+
 Check in `wrangler.jsonc`: `OWNER_EMAIL` is the address that signs in as owner. It is the same one as on the main site.
 
 ## After the first deploy

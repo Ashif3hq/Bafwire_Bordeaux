@@ -61,9 +61,6 @@
 
     <h2>Partner stories</h2>
     <p>A story paid for or supplied by a partner always carries the label <strong>Partner content</strong>. It never leads the front page, and partners have no say in our news.</p>
-
-    <h2>Get in touch</h2>
-    <p>Write to <a href="mailto:hello@ashiflabs.com?subject=Advertising%20on%20Bafwire%20Bordeaux">hello@ashiflabs.com</a> with what you would like to promote and when.</p>
     </div>
     <div data-l="fr" lang="fr">
     <p class="eyebrow"><span class="eyebrow-rule"></span>Partenariats</p>
@@ -91,10 +88,32 @@
 
     <h2>Articles partenaires</h2>
     <p>Un article payé ou fourni par un partenaire porte toujours la mention <strong>Contenu partenaire</strong>. Il n’ouvre jamais la page d’accueil, et les partenaires n’ont aucun droit de regard sur nos informations.</p>
-
-    <h2>Nous contacter</h2>
-    <p>Écrivez à <a href="mailto:hello@ashiflabs.com?subject=Publicit%C3%A9%20sur%20Bafwire%20Bordeaux">hello@ashiflabs.com</a> en précisant ce que vous souhaitez promouvoir et à quelle date.</p>
     </div>
+    <section id="request" class="ad-request" aria-labelledby="requestHeading">
+      <h2 id="requestHeading">Request an advertisement</h2>
+      <p>Tell us what you would like to promote. Sending this form is free and commits you to nothing.</p>
+      <form id="adForm">
+        <label>Your name <input name="name" class="newsletter-input" maxlength="100" autocomplete="name" required /></label>
+        <label>Business or organisation (optional) <input name="business" class="newsletter-input" maxlength="120" autocomplete="organization" /></label>
+        <label>Email address <input type="email" name="email" class="newsletter-input" maxlength="254" autocomplete="email" required /></label>
+        <label>Phone (optional) <input type="tel" name="phone" class="newsletter-input" maxlength="40" autocomplete="tel" /></label>
+        <label>Where it would appear
+          <select name="place" class="newsletter-input">
+            <option value="any">Not sure yet</option>
+            <option value="strip">Sponsor strip</option>
+            <option value="sidebar">Sidebar box</option>
+            <option value="story">End-of-story unit</option>
+            <option value="partner">Partner story</option>
+          </select>
+        </label>
+        <label>When (optional) <input name="when" class="newsletter-input" maxlength="120" placeholder="For example: two weeks in March" autocomplete="off" /></label>
+        <label class="wide">What you would like to promote <textarea name="message" class="newsletter-input" rows="5" maxlength="3000" required></textarea></label>
+        <input type="text" name="website" class="newsletter-hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+        <button type="submit" class="newsletter-btn">Send the request</button>
+      </form>
+      <div id="adMsg" class="newsletter-msg" role="status" aria-live="polite"></div>
+      <p class="newsletter-fine"><span>We use these details only to answer you.</span> <a href="privacy.html">Privacy policy</a><br /><span>You can also write to</span> <a href="mailto:hello@ashiflabs.com?subject=Bafwire%20Bordeaux">hello@ashiflabs.com</a></p>
+    </section>
   </main>
   <footer class="site-footer subpage-footer">
     <div class="container">
@@ -117,5 +136,6 @@
       </div>
     </div>
   </footer>
+  <script src="advertise.js"></script>
 </body>
 </html>

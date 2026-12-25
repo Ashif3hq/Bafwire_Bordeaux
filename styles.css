@@ -897,6 +897,17 @@ kbd { font-family: var(--font-sans); font-size: 0.7rem; border: 1px solid var(--
 .subpage-wrap code { font-size: 0.85em; background: var(--bg-subtle); padding: 1px 5px; border-radius: 4px; }
 .rate-item { border-radius: 0; border-top: 2px solid var(--gold); }
 .rate-tag { font-family: var(--font-sans); letter-spacing: 0.2em; font-size: 0.68rem; color: var(--ink-muted); }
+.ad-invite { margin-top: 28px; padding-top: 14px; border-top: 1px solid var(--border); font-family: var(--font-sans); font-size: 0.84rem; color: var(--ink-muted); }
+.ad-invite a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+.ad-request { scroll-margin-top: 110px; }
+.ad-request form { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 16px; margin-top: 20px; }
+.ad-request form[hidden] { display: none; }
+.ad-request label { font-size: 0.84rem; font-weight: 600; color: var(--ink); }
+.ad-request .newsletter-input { display: block; margin-top: 6px; min-height: 48px; font: inherit; font-size: 1rem; font-weight: 400; color: var(--ink); }
+.ad-request textarea { resize: vertical; }
+.ad-request .wide, .ad-request button { grid-column: 1 / -1; }
+.ad-request button { justify-self: start; padding: 16px 28px; }
+.ad-request .newsletter-msg { font-size: 1rem; margin-top: 16px; }
 .subpage-footer { margin-top: 0; padding: 24px 0; }
 .subpage-footer .footer-bottom { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px; padding-top: 0; }
 .subpage-footer .editions { padding-top: 0; margin-bottom: 18px; }
