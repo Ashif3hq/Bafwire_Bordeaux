@@ -2,9 +2,8 @@
 // Pages and files are static assets (see /wrangler.jsonc). Only /api/* and unknown addresses run this code.
 //
 // Bindings: ASSETS (the site), STUDIO_KV (sign-in codes, team, drafts, photos, newsletter subscribers)
-// Secrets:  TOKEN_SECRET (signs sessions), GITHUB_TOKEN (stories), RESEND_API_KEY (sign-in emails, newsletter, advertising requests),
-//           ADS_EMAIL (optional: where advertising requests go, instead of OWNER_EMAIL)
-// Vars:     OWNER_EMAIL, MAIL_FROM, GITHUB_REPO, GITHUB_BRANCH
+// Secrets:  TOKEN_SECRET (signs sessions), GITHUB_TOKEN (stories), RESEND_API_KEY (sign-in emails, newsletter, advertising requests)
+// Vars:     OWNER_EMAIL, ADS_EMAIL (gets advertising requests), MAIL_FROM, GITHUB_REPO, GITHUB_BRANCH
 //
 // The newsletter (newsletter.js) is this site's own. No route may ever list emails or contacts from the mail service.
 

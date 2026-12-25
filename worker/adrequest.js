@@ -1,5 +1,5 @@
-// The advertising request form on /advertise. Each request goes by email to the owner (or to the
-// optional secret ADS_EMAIL) and is stored nowhere. The answer to the reader never names that address.
+// The advertising request form on /advertise. Each request goes by email to ADS_EMAIL (or to
+// OWNER_EMAIL if that is empty) and is stored nowhere. The answer to the reader never names that address.
 const PLACES = {
   any: "Not sure yet",
   strip: "Sponsor strip (front page)",

@@ -29,6 +29,7 @@
   "kv_namespaces": [{ "binding": "STUDIO_KV" }],
   "vars": {
     "OWNER_EMAIL": "videohqyoutub@gmail.com",
+    "ADS_EMAIL": "info@ashiflabs.com", // gets the advertising requests from /advertise
     "MAIL_FROM": "Bafwire Bordeaux <bordeaux@ashiflabs.com>",
     "GITHUB_REPO": "Ashif3hq/Bafwire_Bordeaux",
     "GITHUB_BRANCH": "main"

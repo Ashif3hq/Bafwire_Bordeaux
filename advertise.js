@@ -1,4 +1,4 @@
-/* The request form on /advertise. worker/adrequest.js emails it to the owner. */
+/* The request form on /advertise. worker/adrequest.js emails it to ADS_EMAIL. */
 document.getElementById("adForm").addEventListener("submit", async e => {
   e.preventDefault();
   const form = e.target;
