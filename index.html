@@ -60,6 +60,7 @@
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
           <span class="visually-hidden" id="themeLabel">Dark mode</span>
         </button>
+        <a href="#newsletter" class="btn btn-solid btn-sm header-subscribe" data-newsletter-link hidden>Subscribe</a>
       </div>
     </div>
 
@@ -75,8 +76,14 @@
   <!-- Christmas touch, switches itself off after New Year's Day -->
   <script src="holiday.js"></script>
 
-  <!-- Hero: today's lead story (home page only) -->
-  <section class="hero" id="hero" aria-label="Lead story"></section>
+  <!-- Today's lead story with the latest stories beside it (home page only) -->
+  <div class="container front-lead" id="frontLead" hidden>
+    <section class="hero" id="hero" aria-label="Lead story"></section>
+    <aside class="lead-side" aria-labelledby="leadSideHeading">
+      <h2 class="block-heading" id="leadSideHeading">Latest</h2>
+      <ul id="leadSideList"></ul>
+    </aside>
+  </div>
 
   <!-- Front page / section listing -->
   <main class="container main-content" id="frontPage" tabindex="-1">
@@ -89,11 +96,11 @@
     <!-- Top stories under the hero + editor's picks -->
     <section class="front-top" id="frontTop" aria-label="Top stories">
       <div class="top-stories">
-        <h2 class="eyebrow-heading"><span class="eyebrow-rule"></span>Top stories</h2>
+        <h2 class="block-heading">Top stories</h2>
         <div class="secondary-grid" id="secondaryStories"></div>
       </div>
       <aside class="mostread-col" aria-labelledby="mostReadHeading">
-        <h2 class="eyebrow-heading" id="mostReadHeading"><span class="eyebrow-rule"></span>Editor’s picks</h2>
+        <h2 class="block-heading" id="mostReadHeading">Editor’s picks</h2>
         <ol class="mostread-list" id="trendingList"></ol>
       </aside>
     </section>
