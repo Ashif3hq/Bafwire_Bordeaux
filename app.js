@@ -93,7 +93,8 @@ const SOURCE_NOTES = {
   partner: T("Paid for or supplied by a partner. It is not independent reporting.")
 };
 
-const HOME_RIVER_COUNT = 8;
+const HOME_SIDE_COUNT = 6;  // Latest, beside the lead
+const HOME_RIVER_COUNT = 6; // More news
 const LISTING_PAGE_SIZE = 12;
 
 const specLabel = a => SOURCE_LABELS[a.specLevel] || "";
@@ -262,7 +263,7 @@ function pickVaried(list, count, shown, { perTopic = 1, perCat = 3 } = {}) {
   return out;
 }
 
-// Partner content never leads or fills Top stories, and only one at a time is mixed into Latest.
+// Partner content never leads or fills Top stories, and only one at a time is mixed into More news.
 function pickFrontPage() {
   const newest = byNewest(ARTICLES);
   const news = newest.filter(a => !isPartner(a));
@@ -270,6 +271,8 @@ function pickFrontPage() {
   const shown = new Set([lead]);
   const secondary = pickVaried(news, 3, shown, { perCat: 1, perTopic: 0 });
   secondary.forEach(a => shown.add(a));
+  const side = pickVaried(news, HOME_SIDE_COUNT, shown);
+  side.forEach(a => shown.add(a));
   const river = mixPartner(pickVaried(news, HOME_RIVER_COUNT, shown), newest.filter(isPartner),
     { max: 1, every: 3, count: HOME_RIVER_COUNT });
   river.forEach(a => shown.add(a));
@@ -278,53 +281,30 @@ function pickFrontPage() {
   const pool = news.filter(a => !a.topic).sort((x, y) => rank(y) - rank(x));
   const picks = [...pickVaried(pool, 5, shown, { perCat: 1 })];
   if (picks.length < 5) picks.push(...pickVaried(pool, 5 - picks.length, new Set([...shown, ...picks]), { perCat: 2 }));
-  return { lead, secondary, river, picks, shown };
-}
-
-// Italicise the part after an em dash or colon, like a magazine cover line.
-function heroTitleHtml(title) {
-  const m = String(title).match(/^(.{12,}?)(\s*[—:–]\s*)(.{6,})$/);
-  if (!m) return title;
-  const sep = m[2].trim() === ":" ? (LANG === "fr" ? "\u00a0: " : ": ") : "—";
-  return `${m[1]}${sep}<em>${m[3]}</em>`;
-}
-
-function heroStats() {
-  const newest = Math.max(...ARTICLES.map(parseDate));
-  const weekAgo = newest - 7 * 864e5;
-  const thisWeek = ARTICLES.filter(a => parseDate(a) > weekAgo).length;
-  const official = ARTICLES.filter(a => a.specLevel === "official").length;
-  const pct = Math.round((official / ARTICLES.length) * 100);
-  return [
-    { value: thisWeek, label: T("Stories this week") },
-    { value: `${pct}%`, label: T("From official sources") },
-    { value: new Set(ARTICLES.map(a => a.source).filter(Boolean)).size, label: T("Sources cited") }
-  ];
+  return { lead, side, secondary, river, picks, shown };
 }
 
 function renderHero(lead) {
   const hero = document.getElementById("hero");
-  const today = new Date().toLocaleDateString(LANG === "fr" ? "fr-FR" : "en-GB", { weekday: "long", day: "numeric", month: "long" });
+  // Two background stories under the lead, chosen by the editor in its `related` field
+  const more = (lead.related || []).map(id => ARTICLES.find(a => a.id === id)).filter(a => a && !isPartner(a)).slice(0, 2);
   hero.innerHTML = `
     <div class="hero-media">${renderArt(lead).replace('loading="lazy"', 'loading="eager" fetchpriority="high"')}</div>
-    <div class="container hero-inner">
+    <div class="hero-inner">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="eyebrow-rule"></span><span>${today}</span><span class="hero-kicker">${CATEGORY_LABELS[lead.category] || ""}</span></p>
-        <h1 class="hero-title ${lead.title.length > 72 ? "is-long" : lead.title.length > 46 ? "is-medium" : ""}"><a href="${articleHref(lead)}">${heroTitleHtml(lead.title)}</a></h1>
+        <p class="hero-kicker cat-tag" data-cat="${lead.category}">${CATEGORY_LABELS[lead.category] || ""}</p>
+        <h1 class="hero-title"><a href="${articleHref(lead)}">${lead.title}</a></h1>
         <p class="hero-dek">${lead.excerpt}</p>
         <div class="hero-meta">
           ${isNewForReader(lead) ? `<span class="new-tag">${T("New")}</span>` : ""}
+          <span>${fmtDate(lead.date)}</span>
           <span>${lead.readTime || ""}</span>
           ${specLabel(lead) ? `<span class="spec-badge" data-level="${lead.specLevel}">${specLabel(lead)}</span>` : ""}
           ${saveButton(lead)}
         </div>
-        <div class="hero-actions">
-          <a class="btn btn-solid" href="${articleHref(lead)}">${T("Read the story")}</a>
-          <a class="btn btn-outline" href="#section/whatson">${T("See what’s on")}</a>
-        </div>
-        <div class="hero-stats">
-          ${heroStats().map(st => `<div class="hero-stat"><strong>${st.value}</strong><span>${st.label}</span></div>`).join("")}
-        </div>
+        ${more.length ? `<ul class="hero-more" aria-label="${T("Background to this story")}">
+          ${more.map(a => `<li><a href="${articleHref(a)}">${a.title}</a></li>`).join("")}
+        </ul>` : ""}
       </div>
     </div>
     ${lead.imageCredit ? `<div class="hero-credit">${lead.imageCredit}</div>` : ""}
@@ -332,8 +312,18 @@ function renderHero(lead) {
 }
 
 function renderFrontTop(front) {
-  const { lead, secondary, picks } = front;
+  const { lead, side, secondary, picks } = front;
   renderHero(lead);
+
+  document.getElementById("leadSideList").innerHTML = side.map(a => `
+    <li class="${readClass(a)}">
+      <div>
+        ${createMetaRow(a, { showLabel: false })}
+        <a class="story-link" href="${articleHref(a)}"><h3 class="headline">${a.title}</h3></a>
+      </div>
+      <a class="story-link" href="${articleHref(a)}" tabindex="-1" aria-hidden="true">${thumb(a)}</a>
+    </li>
+  `).join("");
 
   document.getElementById("secondaryStories").innerHTML = secondary.map(a => `
     <article class="secondary-item ${readClass(a)}">
@@ -374,7 +364,7 @@ function renderTopicStrip() {
   box.innerHTML = live.map(tp => `
     <div class="topic-block">
       <div class="topic-intro">
-        <p class="eyebrow"><span class="eyebrow-rule"></span>${T("Running story")}</p>
+        <p class="label">${T("Running story")}</p>
         <h2 class="headline"><a href="#topic/${tp.slug}">${tp.title}</a></h2>
         <p class="dek">${tp.description}</p>
         <a class="topic-all" href="#topic/${tp.slug}">${T("All {n} stories ›", { n: tp.stories.length })}</a>
@@ -524,7 +514,7 @@ function renderSectionFronts(front) {
     // A block needs enough stories to fill the row and at least one that is not on the page yet.
     if (items.length < 3 || items.every(i => shown.has(i))) return "";
     return `
-      <section class="section-front reveal" aria-labelledby="sf-${cat}">
+      <section class="section-front${items.length === 1 ? " is-single" : ""}" aria-labelledby="sf-${cat}">
         <div class="section-rule">
           <h2 id="sf-${cat}"><button type="button" data-goto-cat="${cat}">${CATEGORY_LABELS[cat]}</button></h2>
           <button type="button" class="more-link" data-goto-cat="${cat}">${T("More in {x} ›", { x: CATEGORY_LABELS[cat] })}</button>
@@ -555,7 +545,7 @@ function renderAll() {
   document.getElementById("topicStrip").hidden = true;
   if (!ARTICLES.length) {
     // Nothing to show yet: keep the page quiet while loading, explain if loading failed
-    ["frontTop", "hero", "forYou", "listingHeader", "sectionFronts"].forEach(id => { document.getElementById(id).hidden = true; });
+    ["frontTop", "frontLead", "forYou", "listingHeader", "sectionFronts"].forEach(id => { document.getElementById(id).hidden = true; });
     document.getElementById("loadMoreBtn").hidden = true;
     document.getElementById("articlesGrid").innerHTML = loadState === "failed"
       ? `<div class="empty-state"><h3>${T("The stories did not load")}</h3><p>${T('Check your connection and reload the page, or browse <a href="/news/">all stories</a>.')}</p></div>`
@@ -564,7 +554,7 @@ function renderAll() {
     return;
   }
   document.getElementById("frontTop").hidden = !home;
-  document.getElementById("hero").hidden = !home;
+  document.getElementById("frontLead").hidden = !home;
   if (!home) document.getElementById("forYou").hidden = true;
   document.getElementById("listingHeader").hidden = home;
   document.getElementById("sectionFronts").hidden = !home;
@@ -572,7 +562,7 @@ function renderAll() {
   if (home && ARTICLES.length) {
     const front = pickFrontPage();
     renderFrontTop(front);
-    renderRiver(front.river, { heading: T("Latest"), showMore: false });
+    renderRiver(front.river, { heading: T("More news"), showMore: false });
     renderTopicStrip();
     renderSectionFronts(front);
     renderForYou(front);
@@ -586,7 +576,6 @@ function renderAll() {
   }
   renderSidebarAd();
   syncNavState();
-  observeReveals();
 }
 
 function syncNavState() {
@@ -799,7 +788,7 @@ function openModal(id) {
     <a href="${articleHref(next)}">
       ${thumb(next)}
       <div>
-        <p class="eyebrow"><span class="eyebrow-rule"></span>${T("Up next")}</p>
+        <p class="label">${T("Up next")}</p>
         <h3 class="headline">${next.title}</h3>
         <div class="byline"><span class="cat-tag" data-cat="${next.category}">${CATEGORY_LABELS[next.category]}</span>${partnerTag(next)}<span>${next.readTime || ""}</span></div>
       </div>
@@ -993,19 +982,6 @@ async function submitNewsletter(form) {
     btn.disabled = false;
     btn.textContent = label;
   }
-}
-
-/* Fade in blocks below the fold as they scroll into view */
-let revealObserver = null;
-function observeReveals() {
-  const items = document.querySelectorAll(".reveal:not(.in)");
-  if (!("IntersectionObserver" in window)) { items.forEach(el => el.classList.add("in")); return; }
-  if (!revealObserver) {
-    revealObserver = new IntersectionObserver(entries => {
-      entries.forEach(en => { if (en.isIntersecting) { en.target.classList.add("in"); revealObserver.unobserve(en.target); } });
-    }, { rootMargin: "0px 0px -8% 0px" });
-  }
-  items.forEach(el => revealObserver.observe(el));
 }
 
 /* ==========================================================================
