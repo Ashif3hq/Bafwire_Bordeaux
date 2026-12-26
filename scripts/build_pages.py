@@ -254,6 +254,7 @@ def footer_html():
         <a href="https://dubai.bafwire.com">{T("Dubai")}</a>
         <a href="https://bahrain.bafwire.com">{T("Bahrain")}</a>
         <a href="https://bordeaux.bafwire.com" aria-current="true">Bordeaux</a>
+        <a href="https://paris.bafwire.com">Paris</a>
       </nav>
       <div class="footer-bottom">
         <a href="/" class="footer-brand">Ba<i>f</i><b>wire</b><span>.</span><small>Bordeaux</small></a>
