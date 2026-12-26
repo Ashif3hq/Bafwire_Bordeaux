@@ -74,6 +74,7 @@ const FR_TEXT = /*FR*/{
   "Global": "Monde",
   "Dubai": "Dubaï",
   "Bahrain": "Bahreïn",
+  "India": "Inde",
   "Legal": "Informations légales",
   "Legal notice": "Mentions légales",
   "AshifLabs. All rights reserved.": "AshifLabs. Tous droits réservés.",

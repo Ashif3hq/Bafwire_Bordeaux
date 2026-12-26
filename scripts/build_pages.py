@@ -253,6 +253,7 @@ def footer_html():
         <a href="https://bafwire.com">{T("Global")}</a>
         <a href="https://dubai.bafwire.com">{T("Dubai")}</a>
         <a href="https://bahrain.bafwire.com">{T("Bahrain")}</a>
+        <a href="https://india.bafwire.com">{T("India")}</a>
         <a href="https://bordeaux.bafwire.com" aria-current="true">Bordeaux</a>
         <a href="https://paris.bafwire.com">Paris</a>
       </nav>
