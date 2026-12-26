@@ -1,6 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://bordeaux.bafwire.com/news/swan-lake-grand-theatre-january-3-2027</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>A new Swan Lake at the Grand-Théâtre: the last dances are on January 3</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/news/garage-moderne-bacalan-repair-meals</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>Fix your own car, share a meal: inside the Garage Moderne in Bacalan</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/news/bordeaux-malta-km-malta-airlines-april-2027</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>Bordeaux to Malta: direct flights start on April 1</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/news/salon-etudiant-bordeaux-january-2027</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>What to study next? A free student fair opens in Bordeaux on January 8</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/news/felins-wild-cats-museum-bordeaux</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>38 species, one family: meet the wild cats at Bordeaux’s natural history museum</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/news/trente-trente-festival-january-2027</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>Dance, circus and music in small doses: Trente Trente returns on January 21</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://bordeaux.bafwire.com/news/bordeaux-christmas-market-last-weekend-2026</loc>
     <news:news>
       <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
@@ -222,6 +270,54 @@
       <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-24</news:publication_date>
       <news:title>Why Bordeaux is called the Port of the Moon</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/fr/news/swan-lake-grand-theatre-january-3-2027</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>Un nouveau Lac des cygnes au Grand-Théâtre : dernières danses le 3 janvier</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/fr/news/garage-moderne-bacalan-repair-meals</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>Réparer sa voiture et partager un repas : le Garage Moderne à Bacalan</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/fr/news/bordeaux-malta-km-malta-airlines-april-2027</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>De Bordeaux à Malte : des vols directs dès le 1er avril</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/fr/news/salon-etudiant-bordeaux-january-2027</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>Que faire après le bac ? Un salon gratuit ouvre à Bordeaux le 8 janvier</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/fr/news/felins-wild-cats-museum-bordeaux</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>38 espèces, une famille : les félins s’exposent au Muséum de Bordeaux</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/fr/news/trente-trente-festival-january-2027</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>Danse, cirque et musique en formats courts : Trente Trente revient le 21 janvier</news:title>
     </news:news>
   </url>
   <url>
