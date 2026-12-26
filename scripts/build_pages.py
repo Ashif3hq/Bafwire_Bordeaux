@@ -239,7 +239,7 @@ def header_html():
       <nav class="nav-tabs" aria-label="{T("Sections")}">
         <a class="nav-tab" href="/">{T("Home")}</a>{tabs}
       </nav>
-      <div class="header-tools"><button type="button" class="tool-btn lang-btn" data-lang-switch>{"EN" if LANG == "fr" else "FR"}</button></div>
+      <div class="header-tools"><button type="button" class="tool-btn lang-btn" data-lang-switch>{"EN" if LANG == "fr" else "FR"}</button><a href="/#newsletter" class="btn btn-solid btn-sm header-subscribe">{T("Subscribe")}</a></div>
     </div>
   </header>"""
 
@@ -494,7 +494,7 @@ def topic_page(slug, stories):
 {THEME_SCRIPT}
 {header_html()}
   <main class="subpage-wrap topic-page">
-    <p class="eyebrow"><span class="eyebrow-rule"></span>{T("Running story")}</p>
+    <p class="label">{T("Running story")}</p>
     <h1>{tp['title']}</h1>
     <p class="subpage-lead">{tp['description']}</p>{items}
   </main>
@@ -524,8 +524,8 @@ def archive_page(stories):
 {THEME_SCRIPT}
 {header_html()}
   <main class="subpage-wrap">
-    <p class="eyebrow"><span class="eyebrow-rule"></span>{T("Archive")}</p>
-    <h1>{T("All <em>stories</em>")}</h1>
+    <p class="label">{T("Archive")}</p>
+    <h1>{T("All stories")}</h1>
     <p class="subpage-lead">{desc}</p>
     <ul class="archive-list">{items}
     </ul>
