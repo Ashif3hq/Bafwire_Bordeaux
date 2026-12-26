@@ -57,14 +57,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://bordeaux.bafwire.com/news/eiffel-tower-christmas-eve-paris-2026</loc>
-    <news:news>
-      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-25</news:publication_date>
-      <news:title>From Bordeaux to the Eiffel Tower for the holidays: our Christmas Eve photos and what is still on</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://bordeaux.bafwire.com/news/place-de-la-bourse-light-show-january-3</loc>
     <news:news>
       <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
@@ -286,14 +278,6 @@
       <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
       <news:publication_date>2026-12-26</news:publication_date>
       <news:title>162 litres d’acétone récupérés : comment les labos bordelais essaient de moins gaspiller</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://bordeaux.bafwire.com/fr/news/eiffel-tower-christmas-eve-paris-2026</loc>
-    <news:news>
-      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-25</news:publication_date>
-      <news:title>De Bordeaux à la tour Eiffel pour les fêtes : nos photos du 24 décembre et ce qu’on peut encore y faire</news:title>
     </news:news>
   </url>
   <url>
