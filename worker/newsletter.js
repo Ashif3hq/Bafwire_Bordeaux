@@ -20,7 +20,7 @@ const MAX_STORIES = 8;
 const BATCH = 100; // the most the mail service takes in one call
 const MAX_BATCHES = 10; // per run; a longer list continues with the next run
 
-const CATEGORY_LABELS = { news: "News", business: "Business", jobs: "Jobs & Visas", whatson: "What’s On", culture: "Culture", tech: "Science & Tech" };
+const CATEGORY_LABELS = { news: "News", business: "Business", jobs: "Jobs & Visas", whatson: "What’s On", sport: "Sport", culture: "Culture", tech: "Science & Tech" };
 
 const isOpen = (env) => Boolean(env.TOKEN_SECRET && env.STUDIO_KV && env.RESEND_API_KEY);
 

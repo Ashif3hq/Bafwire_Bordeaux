@@ -26,6 +26,7 @@
   --red-soft: #FBEAE8;
   --blue: #1F5B78;
   --blue-soft: #E7F1F6;
+  --sport: #1F5F6B;
   --tech: #556B2F;
   --tech-soft: #EDF2E3;
   --culture: #7A2E3A;
@@ -61,6 +62,7 @@
     --red-soft: rgba(224, 90, 71, 0.15);
     --blue: #7FBAD6;
     --blue-soft: rgba(90, 163, 196, 0.15);
+    --sport: #7FC4D1;
     --tech: #A7C957;
     --tech-soft: rgba(167, 201, 87, 0.15);
     --culture: #D98C99;
@@ -823,6 +825,7 @@ table.data td:last-child, table.data th:last-child { padding-right: 2px; }
 .cat-pill[data-cat="jobs"] { color: var(--green); }
 .cat-pill[data-cat="tech"] { color: var(--tech); }
 .cat-pill[data-cat="whatson"] { color: var(--amber); }
+.cat-pill[data-cat="sport"] { color: var(--sport); }
 .cat-pill[data-cat="culture"] { color: var(--culture); }
 
 .featured-pill {

@@ -24,7 +24,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DATA_PATH = ROOT / "data" / "articles.json"
 
-CATEGORIES = ["news", "business", "jobs", "whatson", "culture", "tech"]
+CATEGORIES = ["news", "business", "jobs", "whatson", "sport", "culture", "tech"]
 SPEC_LEVELS = ["official", "reported", "firsthand", "developing", "partner"]
 REQUIRED = ["id", "title", "excerpt", "category", "specLevel", "date", "image", "imageCredit"]
 NO_SOURCE_NEEDED = ["firsthand", "partner"]  # every other story must link what it is based on

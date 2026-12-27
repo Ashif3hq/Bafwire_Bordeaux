@@ -7,6 +7,7 @@ const CATEGORY_LABELS = {
   business: T("Business"),
   jobs: T("Jobs & Visas"),
   whatson: T("What’s On"),
+  sport: T("Sport"),
   culture: T("Culture"),
   tech: T("Science & Tech")
 };
@@ -81,6 +82,7 @@ const CATEGORY_DESCRIPTIONS = {
   business: T("Companies, the economy, property and money in the metropolitan area."),
   jobs: T("Work permits, visas, pay and hiring, explained in plain words."),
   whatson: T("Events, exhibitions, food and family days out."),
+  sport: T("Football and rugby: the Girondins, Union Bordeaux-Bègles, Ligue 1 and the Top 14."),
   culture: T("Heritage, art, music and the people behind them."),
   tech: T("Research, start-ups, space and the technology built or used in Bordeaux.")
 };

@@ -44,6 +44,7 @@ CATEGORY_LABELS = {
     "business": "Business",
     "jobs": "Jobs & Visas",
     "whatson": "What’s On",
+    "sport": "Sport",
     "culture": "Culture",
     "tech": "Science & Tech",
 }
@@ -510,7 +511,7 @@ def archive_page(stories):
         f'{html.escape(category(a))} · {html.escape(show_date(a["date"]))}</span></li>'
         for a in stories
     )
-    desc = T("Every story published on Bafwire Bordeaux: news, business, jobs and visas, events, culture, science and technology.")
+    desc = T("Every story published on Bafwire Bordeaux: news, business, jobs and visas, events, sport, culture, science and technology.")
     return f"""<!DOCTYPE html>
 <html lang="{LANG}">
 <head>

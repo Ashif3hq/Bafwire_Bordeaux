@@ -149,7 +149,7 @@ async function rateLimited(env, key, limit, ttl) {
    Owner Studio: sign-in with an emailed code, site files, settings
    ========================================================================== */
 
-const ARTICLE_CATEGORIES = ["news", "business", "jobs", "whatson", "culture", "tech"];
+const ARTICLE_CATEGORIES = ["news", "business", "jobs", "whatson", "sport", "culture", "tech"];
 const ARTICLE_SPEC_LEVELS = ["official", "reported", "firsthand", "developing", "partner"];
 const NO_SOURCE_NEEDED = ["firsthand", "partner"];
 const OWNER_SESSION_TTL = 12 * 60 * 60;
