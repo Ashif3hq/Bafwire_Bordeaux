@@ -30,10 +30,12 @@ The site grows every day; the cost of a day's work must not.
 
 Good first sources: bordeaux.fr (agenda, le-mag), bordeaux-metropole.fr, infotbm.com, bordeaux.aeroport.fr, u-bordeaux.fr, bordeaux-tourisme.com.
 
+**Sport** (asked for by the owner, Dec 27, 2026): Union Bordeaux-Bègles (Top 14, Champions Cup) and the Girondins (Régional 1, sixth level: not in Ligue 1), then big Ligue 1 and Top 14 news. Results and what comes next, told neutrally: a defeat is a score, not a criticism. Check date, time and stadium on the club's own site, because kick-offs move after the league's first programme. No club logos, and no photos from club or press sites. Sources: top14.lnr.fr, ubbrugby.com, billetterie.girondins.com, ligue1.com.
+
 | field | notes |
 |---|---|
 | `id` | `lowercase-words-with-dashes`. It is the address `/news/<id>` (French: `/fr/news/<id>`) and never changes. |
-| `category` | `news` · `business` · `jobs` (Jobs & Visas) · `whatson` (What's On) · `culture` · `tech` (Science & Tech) |
+| `category` | `news` · `business` · `jobs` (Jobs & Visas) · `whatson` (What's On) · `sport` · `culture` · `tech` (Science & Tech) |
 | `specLevel` | How we know it: `official` (announced by the organisation itself) · `reported` (established press or specialist firm) · `firsthand` (our own reporting) · `developing` (may still change) · `partner` (paid for or supplied; never leads the front page) |
 | `date` | Exactly `Mon D, YYYY`, in English. Pages show it in the reader's language. Sorting uses it, newest first. |
 | `body` | List of paragraphs, inline HTML allowed. An item starting with `<figure>` or `<blockquote>` is used as is. |

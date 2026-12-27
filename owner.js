@@ -13,6 +13,7 @@
     ["business", "Business"],
     ["jobs", "Jobs & Visas"],
     ["whatson", "What’s On"],
+    ["sport", "Sport"],
     ["culture", "Culture"],
     ["tech", "Science & Tech"]
   ];
