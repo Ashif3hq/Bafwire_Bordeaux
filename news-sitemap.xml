@@ -1,6 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://bordeaux.bafwire.com/news/castres-ubb-17-45-december-27-2026</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>Six tries in Castres: UBB win 45-17 and are fourth in the Top 14</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/news/guignol-guerin-puppets-hotel-de-ragueneau</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>Bordeaux’s puppet family since 1853: Guignol Guérin opens its trunks until February 10</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/news/fairy-tale-villains-bibliotheque-meriadeck</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>Wolves, ogres and witches: a free exhibition gives fairy-tale villains the lead</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/news/salon-alternance-bordeaux-march-2027</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>Study and get paid: Bordeaux’s work-study fair is on March 12 and 13</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/news/flying-whales-airship-factory-laruscade</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>A 200-metre airship from the Gironde: Flying Whales raises €90 million</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/news/soil-exhibition-jardin-botanique-bastide</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>What lives under your feet? The botanical garden explains the soil until February 28</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://bordeaux.bafwire.com/news/girondins-january-2027-merignac</loc>
     <news:news>
       <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
@@ -118,6 +166,54 @@
       <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-26</news:publication_date>
       <news:title>162 litres of acetone saved: how Bordeaux’s labs try to waste less</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/fr/news/castres-ubb-17-45-december-27-2026</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>Six essais à Castres : l’UBB gagne 45-17 et prend la quatrième place du Top 14</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/fr/news/guignol-guerin-puppets-hotel-de-ragueneau</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>Des marionnettistes bordelais depuis 1853 : Guignol Guérin ouvre ses malles jusqu’au 10 février</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/fr/news/fairy-tale-villains-bibliotheque-meriadeck</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>Loups, ogres et sorcières : une exposition gratuite donne le premier rôle aux méchants des contes</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/fr/news/salon-alternance-bordeaux-march-2027</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>Étudier en étant payé : le Salon de l’alternance de Bordeaux a lieu les 12 et 13 mars</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/fr/news/flying-whales-airship-factory-laruscade</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>Un dirigeable de 200 mètres en Gironde : Flying Whales lève 90 millions d’euros</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/fr/news/soil-exhibition-jardin-botanique-bastide</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>Qui vit sous nos pieds ? Le Jardin botanique explique le sol jusqu’au 28 février</news:title>
     </news:news>
   </url>
   <url>
