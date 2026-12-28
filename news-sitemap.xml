@@ -1,6 +1,46 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://bordeaux.bafwire.com/news/winter-sales-bordeaux-january-6-2027</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29</news:publication_date>
+      <news:title>Winter sales start on January 6 and last five weeks this time</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/news/arlette-gruss-circus-quinconces-january-2027</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29</news:publication_date>
+      <news:title>Under the big top at Quinconces: the Arlette Gruss circus stays until January 24</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/news/bordeaux-cairo-direct-flights-winter-2026</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29</news:publication_date>
+      <news:title>Bordeaux to Cairo without a change: a new Sunday flight this winter</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/news/archaeology-box-bordeaux-innovation-prototypes</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29</news:publication_date>
+      <news:title>A laboratory in a box for archaeologists, and other ideas from Bordeaux campuses</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/news/stamp-prices-january-2027</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29</news:publication_date>
+      <news:title>New stamp prices on January 1: a green letter goes to €1.67</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://bordeaux.bafwire.com/news/castres-ubb-17-45-december-27-2026</loc>
     <news:news>
       <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
@@ -166,6 +206,46 @@
       <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-26</news:publication_date>
       <news:title>162 litres of acetone saved: how Bordeaux’s labs try to waste less</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/fr/news/winter-sales-bordeaux-january-6-2027</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-29</news:publication_date>
+      <news:title>Les soldes d&#x27;hiver commencent le 6 janvier et durent cette fois cinq semaines</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/fr/news/arlette-gruss-circus-quinconces-january-2027</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-29</news:publication_date>
+      <news:title>Sous le chapiteau aux Quinconces : le cirque Arlette Gruss reste jusqu&#x27;au 24 janvier</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/fr/news/bordeaux-cairo-direct-flights-winter-2026</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-29</news:publication_date>
+      <news:title>Bordeaux–Le Caire sans escale : un nouveau vol du dimanche cet hiver</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/fr/news/archaeology-box-bordeaux-innovation-prototypes</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-29</news:publication_date>
+      <news:title>Un laboratoire dans une valise pour les archéologues, et d&#x27;autres idées des campus bordelais</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/fr/news/stamp-prices-january-2027</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-29</news:publication_date>
+      <news:title>Timbres : de nouveaux tarifs au 1er janvier, la lettre verte à 1,67 €</news:title>
     </news:news>
   </url>
   <url>
