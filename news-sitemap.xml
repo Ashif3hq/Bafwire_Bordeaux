@@ -1,6 +1,46 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://bordeaux.bafwire.com/news/tbm-new-years-eve-night-trams-2026</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-30</news:publication_date>
+      <news:title>New Year’s Eve by tram: which parts of each line run all night</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/news/matisse-bassins-des-lumieres-last-days-january-2</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-30</news:publication_date>
+      <news:title>Last days to see Matisse on the water at the Bassins des Lumières</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/news/university-bordeaux-19-interdisciplinary-projects-2026</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-30</news:publication_date>
+      <news:title>Old pigments, medical leeches, newborn brains: 19 Bordeaux research projects</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/news/halle-de-lemploi-bordeaux-walk-in</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-30</news:publication_date>
+      <news:title>Looking for work in 2027? Bordeaux’s Halle de l’emploi takes walk-ins</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/news/mois-des-petits-bordeaux-libraries-2027</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-30</news:publication_date>
+      <news:title>A month for little ones in Bordeaux libraries starts on January 20</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://bordeaux.bafwire.com/news/new-years-eve-bordeaux-2027-free-parties</loc>
     <news:news>
       <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
@@ -166,6 +206,46 @@
       <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-27</news:publication_date>
       <news:title>Dance, circus and music in small doses: Trente Trente returns on January 21</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/fr/news/tbm-new-years-eve-night-trams-2026</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-30</news:publication_date>
+      <news:title>Réveillon en tram : les tronçons qui roulent toute la nuit</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/fr/news/matisse-bassins-des-lumieres-last-days-january-2</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-30</news:publication_date>
+      <news:title>Derniers jours pour voir Matisse sur l’eau aux Bassins des Lumières</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/fr/news/university-bordeaux-19-interdisciplinary-projects-2026</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-30</news:publication_date>
+      <news:title>Pigments anciens, sangsues médicales, cerveau du nouveau-né : 19 projets de recherche à Bordeaux</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/fr/news/halle-de-lemploi-bordeaux-walk-in</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-30</news:publication_date>
+      <news:title>Un emploi en 2027 ? La Halle de l’emploi de Bordeaux reçoit sans rendez-vous</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/fr/news/mois-des-petits-bordeaux-libraries-2027</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-30</news:publication_date>
+      <news:title>Le Mois des petits dans les bibliothèques de Bordeaux commence le 20 janvier</news:title>
     </news:news>
   </url>
   <url>
