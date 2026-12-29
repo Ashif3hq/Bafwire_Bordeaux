@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://bordeaux.bafwire.com/news/new-years-eve-bordeaux-2027-free-parties</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29</news:publication_date>
+      <news:title>New Year’s Eve in Bordeaux: free parties, street celebrations and where to spend midnight</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://bordeaux.bafwire.com/news/bafwire-medias-websites-advertising-local-shops</loc>
     <news:news>
       <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
@@ -158,6 +166,14 @@
       <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-27</news:publication_date>
       <news:title>Dance, circus and music in small doses: Trente Trente returns on January 21</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/fr/news/new-years-eve-bordeaux-2027-free-parties</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-29</news:publication_date>
+      <news:title>Réveillon à Bordeaux : soirées gratuites, fêtes de quartier et où passer minuit</news:title>
     </news:news>
   </url>
   <url>
