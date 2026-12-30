@@ -1,6 +1,46 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://bordeaux.bafwire.com/news/ubb-munster-chaban-january-10-2027</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-31</news:publication_date>
+      <news:title>Champions Cup: Munster come to Chaban-Delmas on January 10</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/news/le-bato-garonne-boat-guide</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-31</news:publication_date>
+      <news:title>Cross the Garonne by boat: how Bordeaux’s Le Bato works</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/news/capc-ruin-hirschhorn-january-11-2027</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-31</news:publication_date>
+      <news:title>A cardboard ruin with daily theatre: the Capc’s project runs to January 11</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/news/cap-sciences-microbiota-exhibition-2027</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-31</news:publication_date>
+      <news:title>A giant mouth and super-hero bacteria: Cap Sciences explores the gut</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/news/free-museums-bordeaux-january-3-2027</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-31</news:publication_date>
+      <news:title>Free museum Sunday on January 3: where to go in Bordeaux</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://bordeaux.bafwire.com/news/tbm-new-years-eve-night-trams-2026</loc>
     <news:news>
       <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
@@ -145,67 +185,43 @@
     </news:news>
   </url>
   <url>
-    <loc>https://bordeaux.bafwire.com/news/girondins-january-2027-merignac</loc>
+    <loc>https://bordeaux.bafwire.com/fr/news/ubb-munster-chaban-january-10-2027</loc>
     <news:news>
-      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-27</news:publication_date>
-      <news:title>Girondins v Mérignac, twice in eight days: the January dates to know</news:title>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-31</news:publication_date>
+      <news:title>Champions Cup : le Munster vient à Chaban-Delmas le 10 janvier</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://bordeaux.bafwire.com/news/ubb-perpignan-january-2-2027</loc>
+    <loc>https://bordeaux.bafwire.com/fr/news/le-bato-garonne-boat-guide</loc>
     <news:news>
-      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-27</news:publication_date>
-      <news:title>Rugby to start the year: UBB play Perpignan at Chaban-Delmas on January 2</news:title>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-31</news:publication_date>
+      <news:title>Traverser la Garonne en bateau : comment fonctionne Le Bato</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://bordeaux.bafwire.com/news/swan-lake-grand-theatre-january-3-2027</loc>
+    <loc>https://bordeaux.bafwire.com/fr/news/capc-ruin-hirschhorn-january-11-2027</loc>
     <news:news>
-      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-27</news:publication_date>
-      <news:title>A new Swan Lake at the Grand-Théâtre: the last dances are on January 3</news:title>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-31</news:publication_date>
+      <news:title>Une ruine en carton et du théâtre chaque jour : au Capc jusqu’au 11 janvier</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://bordeaux.bafwire.com/news/garage-moderne-bacalan-repair-meals</loc>
+    <loc>https://bordeaux.bafwire.com/fr/news/cap-sciences-microbiota-exhibition-2027</loc>
     <news:news>
-      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-27</news:publication_date>
-      <news:title>Fix your own car, share a meal: inside the Garage Moderne in Bacalan</news:title>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-31</news:publication_date>
+      <news:title>Une bouche géante et des bactéries super-héros : Cap Sciences explore le ventre</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://bordeaux.bafwire.com/news/bordeaux-malta-km-malta-airlines-april-2027</loc>
+    <loc>https://bordeaux.bafwire.com/fr/news/free-museums-bordeaux-january-3-2027</loc>
     <news:news>
-      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-27</news:publication_date>
-      <news:title>Bordeaux to Malta: direct flights start on April 1</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://bordeaux.bafwire.com/news/salon-etudiant-bordeaux-january-2027</loc>
-    <news:news>
-      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-27</news:publication_date>
-      <news:title>What to study next? A free student fair opens in Bordeaux on January 8</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://bordeaux.bafwire.com/news/felins-wild-cats-museum-bordeaux</loc>
-    <news:news>
-      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-27</news:publication_date>
-      <news:title>38 species, one family: meet the wild cats at Bordeaux’s natural history museum</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://bordeaux.bafwire.com/news/trente-trente-festival-january-2027</loc>
-    <news:news>
-      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-27</news:publication_date>
-      <news:title>Dance, circus and music in small doses: Trente Trente returns on January 21</news:title>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2026-12-31</news:publication_date>
+      <news:title>Dimanche 3 janvier, les musées gratuits : où aller à Bordeaux</news:title>
     </news:news>
   </url>
   <url>
@@ -350,70 +366,6 @@
       <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
       <news:publication_date>2026-12-28</news:publication_date>
       <news:title>Qui vit sous nos pieds ? Le Jardin botanique explique le sol jusqu’au 28 février</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://bordeaux.bafwire.com/fr/news/girondins-january-2027-merignac</loc>
-    <news:news>
-      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-27</news:publication_date>
-      <news:title>Girondins–Mérignac, deux fois en huit jours : les dates à retenir en janvier</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://bordeaux.bafwire.com/fr/news/ubb-perpignan-january-2-2027</loc>
-    <news:news>
-      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-27</news:publication_date>
-      <news:title>Du rugby pour commencer l’année : l’UBB reçoit Perpignan à Chaban-Delmas le 2 janvier</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://bordeaux.bafwire.com/fr/news/swan-lake-grand-theatre-january-3-2027</loc>
-    <news:news>
-      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-27</news:publication_date>
-      <news:title>Un nouveau Lac des cygnes au Grand-Théâtre : dernières danses le 3 janvier</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://bordeaux.bafwire.com/fr/news/garage-moderne-bacalan-repair-meals</loc>
-    <news:news>
-      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-27</news:publication_date>
-      <news:title>Réparer sa voiture et partager un repas : le Garage Moderne à Bacalan</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://bordeaux.bafwire.com/fr/news/bordeaux-malta-km-malta-airlines-april-2027</loc>
-    <news:news>
-      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-27</news:publication_date>
-      <news:title>De Bordeaux à Malte : des vols directs dès le 1er avril</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://bordeaux.bafwire.com/fr/news/salon-etudiant-bordeaux-january-2027</loc>
-    <news:news>
-      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-27</news:publication_date>
-      <news:title>Que faire après le bac ? Un salon gratuit ouvre à Bordeaux le 8 janvier</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://bordeaux.bafwire.com/fr/news/felins-wild-cats-museum-bordeaux</loc>
-    <news:news>
-      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-27</news:publication_date>
-      <news:title>38 espèces, une famille : les félins s’exposent au Muséum de Bordeaux</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://bordeaux.bafwire.com/fr/news/trente-trente-festival-january-2027</loc>
-    <news:news>
-      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-27</news:publication_date>
-      <news:title>Danse, cirque et musique en formats courts : Trente Trente revient le 21 janvier</news:title>
     </news:news>
   </url>
 </urlset>
