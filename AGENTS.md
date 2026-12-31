@@ -53,7 +53,7 @@ Good first sources: bordeaux.fr (agenda, le-mag), bordeaux-metropole.fr, infotbm
 | Links to the other editions (footer row) | `class="editions"` in `index.html`, the four text pages and `footer_html()` in `scripts/build_pages.py`. A new edition goes in all six. |
 | Christmas touch (front page) | `holiday.js`: holly on the logo, one greeting line. Stops by itself on the date in `ENDS`; after that it can be deleted with its script tag in `index.html`. |
 | About, privacy, legal, advertise | `about.html`, `privacy.html`, `legal.html`, `advertise.html`: one `data-l="en"` and one `data-l="fr"` block each; change both. New localStorage keys go in `privacy.html`. |
-| Story pages and sitemaps | `scripts/build_pages.py` writes `news/`, `fr/news/` and both sitemaps. Cloudflare runs it on every deploy. Never edit those files by hand. |
+| Story pages and sitemaps | `scripts/build_pages.py` writes `news/`, `fr/news/` and both sitemaps. Cloudflare runs it on every deploy. Never edit those files by hand. Every public page carries a robots `index` tag (owner's rule): give a new page one. Only `/owner` and the unsubscribe page are `noindex`. |
 | Explained terms, running topics | `data/glossary.json` (`match` is a regular expression, `fr` holds the French text), `data/topics.json` |
 | Labelled ads | `data/ads.json`: `headerSponsor`, `inFeed`, `articleModal`. Leave a slot out to hide it. |
 | Advertising request form | `advertise.html` (`#request`), `advertise.js`, `worker/adrequest.js`. Emails each request to `ADS_EMAIL` (in `wrangler.jsonc`); stored nowhere. `i18n.js` adds the page and spot (`data-ad-spot`) to every link to the form; the names of the spots are in `adrequest.js`. Never show that address on the site. |

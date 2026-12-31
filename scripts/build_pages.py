@@ -487,6 +487,7 @@ def topic_page(slug, stories):
 <head>
 {HEAD_COMMON}
   <title>{attr(tp['title'])} — {SITE_NAME}</title>
+  <meta name="robots" content="index, follow, max-image-preview:large" />
   <meta name="description" content="{attr(tp['description'])}" />
   <link rel="canonical" href="{url}" />{alternates("/news/topic-" + slug)}
   <script src="/i18n.js"></script>
@@ -517,6 +518,7 @@ def archive_page(stories):
 <head>
 {HEAD_COMMON}
   <title>{T("All stories")} — {SITE_NAME}</title>
+  <meta name="robots" content="index, follow, max-image-preview:large" />
   <meta name="description" content="{desc}" />
   <link rel="canonical" href="{SITE}{prefix()}/news/" />{alternates("/news/")}
   <script src="/i18n.js"></script>
