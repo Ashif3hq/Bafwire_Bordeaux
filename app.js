@@ -642,7 +642,7 @@ function renderEmbeds(article) {
         </div>
         <div class="x-embed-gate" data-src="${src}" data-title="Post by ${escapeAttr(embed.handle)} on X">
           <button type="button" class="btn btn-outline btn-sm">${T("Show post")}</button>
-          <p>${T("Loading it connects you to X, which receives data such as your IP address.")} <a href="/privacy.html#x-posts">${T("Privacy")}</a></p>
+          <p>${T("Loading it connects you to X, which receives data such as your IP address.")} <a href="/privacy#x-posts">${T("Privacy")}</a></p>
         </div>
         ${embed.note ? `<figcaption class="x-embed-note">${embed.note}</figcaption>` : ""}
         <a class="x-embed-link" href="${status}" target="_blank" rel="noopener noreferrer">${T("View the original post on X")}</a>
@@ -747,7 +747,7 @@ function openModal(id) {
     ? `${T("Main source:")} <a href="${escapeAttr(article.sourceUrl)}" target="_blank" rel="noopener noreferrer">${article.source || "source"}</a>`
     : "";
   const evidence = spec
-    ? `<span class="evidence-note"><span class="spec-badge" data-level="${article.specLevel}">${spec}</span>: ${specNote(article)} <a href="about.html#labels">${T("How we label sources")}</a></span>`
+    ? `<span class="evidence-note"><span class="spec-badge" data-level="${article.specLevel}">${spec}</span>: ${specNote(article)} <a href="/about#labels">${T("How we label sources")}</a></span>`
     : "";
   document.getElementById("modalSource").innerHTML = [article.correction ? `<span class="correction"><strong>${T("Correction")}, ${fmtDate(article.updated || article.date)}.</strong> ${article.correction}</span>` : "", sourceLine, evidence].filter(Boolean).join("<br>");
 
@@ -951,7 +951,7 @@ function inlineNewsletterCta() {
         <button type="submit" class="btn btn-solid btn-sm">${T("Sign up")}</button>
       </form>
       <div class="newsletter-msg" role="status" aria-live="polite"></div>
-      <p class="newsletter-fine">${T("By signing up you agree to receive this newsletter. Unsubscribe any time.")} <a href="/privacy.html">${T("Privacy policy")}</a></p>
+      <p class="newsletter-fine">${T("By signing up you agree to receive this newsletter. Unsubscribe any time.")} <a href="/privacy">${T("Privacy policy")}</a></p>
     </aside>
   `;
 }

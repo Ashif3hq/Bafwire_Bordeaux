@@ -93,7 +93,7 @@
     (document.querySelector(".skip-link") || script).insertAdjacentHTML("afterend", `
   <div class="consent-banner" id="consentBanner" role="region" aria-label="${T("Cookie and privacy preferences")}">
     <div class="container consent-inner">
-      <p class="consent-text"><strong>${T("Your privacy.")}</strong> ${T("Your theme and reading list are stored on this device. {vendor} loads only if you accept.", { vendor })} <a href="/privacy.html">${T("Privacy policy")}</a></p>
+      <p class="consent-text"><strong>${T("Your privacy.")}</strong> ${T("Your theme and reading list are stored on this device. {vendor} loads only if you accept.", { vendor })} <a href="/privacy">${T("Privacy policy")}</a></p>
       <div class="consent-actions">
         <button type="button" class="consent-btn" id="consentRejectBtn">${T("Essential only")}</button>
         <button type="button" class="consent-btn" id="consentAcceptBtn">${T("Accept all")}</button>

@@ -3,6 +3,7 @@
    T("English text") gives the text in the current language. Text in the HTML is translated by exact match.
    Blocks with data-l="en" or data-l="fr" are for one language only. scripts/build_pages.py reads the same list. */
 const FR_TEXT = /*FR*/{
+"News from Bordeaux": "Actualités de Bordeaux",
   "Home": "Accueil",
   "News": "Actualités",
   "Business": "Économie",

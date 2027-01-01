@@ -262,11 +262,11 @@ def footer_html():
         <a href="/" class="footer-brand">Ba<i>f</i><b>wire</b><span>.</span><small>Bordeaux</small></a>
         <nav class="subpage-footer-links" aria-label="Site">
           <a href="{prefix()}/news/">{T("All stories")}</a>
-          <a href="/about.html">{T("About")}</a>
+          <a href="/about">{T("About")}</a>
           <a href="/#newsletter">{T("Newsletter")}</a>
-          <a href="/advertise.html">{T("Advertise")}</a>
-          <a href="/privacy.html">{T("Privacy")}</a>
-          <a href="/legal.html">{T("Legal notice")}</a>
+          <a href="/advertise">{T("Advertise")}</a>
+          <a href="/privacy">{T("Privacy")}</a>
+          <a href="/legal">{T("Legal notice")}</a>
         </nav>
         <span>© {year} AshifLabs</span>
       </div>
@@ -332,7 +332,7 @@ def embeds_html(a):
           </div>
           <div class="x-embed-gate" data-src="https://platform.twitter.com/embed/Tweet.html?id={tweet}&amp;theme=light&amp;dnt=true" data-title="Post by {handle} on X">
             <button type="button" class="btn btn-outline btn-sm">{T("Show post")}</button>
-            <p>{T("Loading it connects you to X, which receives data such as your IP address.")} <a href="/privacy.html#x-posts">{T("Privacy")}</a></p>
+            <p>{T("Loading it connects you to X, which receives data such as your IP address.")} <a href="/privacy#x-posts">{T("Privacy")}</a></p>
           </div>
           {note}
           <a class="x-embed-link" href="https://x.com/i/web/status/{tweet}" target="_blank" rel="noopener noreferrer">{T("View the original post on X")}</a>
@@ -347,6 +347,12 @@ def related(a, stories, n=3):
     same = [s for s in stories if s["id"] != a["id"] and s["category"] == a["category"]]
     other = [s for s in stories if s["id"] != a["id"] and s["category"] != a["category"]]
     return list({s["id"]: s for s in picked + same + other}.values())[:n]
+
+
+def page_title(title):
+    """Search engines cut long titles: a long headline goes without the site name."""
+    full = f"{title} — {SITE_NAME}"
+    return full if len(full) <= 70 else title
 
 
 def story_page(a, stories):
@@ -391,7 +397,7 @@ def story_page(a, stories):
                   f'{html.escape(a.get("source") or "source")}</a><br>')
     spec = spec_label(a)
     evidence = (f'<span class="evidence-note"><span class="spec-badge" data-level="{a["specLevel"]}">{spec}</span>: '
-                f'{spec_note(a)} <a href="/about.html#labels">{T("How we label sources")}</a></span>')
+                f'{spec_note(a)} <a href="/about#labels">{T("How we label sources")}</a></span>')
 
     rel = "".join(f"""
           <article>
@@ -413,7 +419,7 @@ def story_page(a, stories):
 <html lang="{LANG}">
 <head>
 {HEAD_COMMON}
-  <title>{html.escape(title)} — {SITE_NAME}</title>
+  <title>{html.escape(page_title(title))}</title>
   <meta name="description" content="{attr(desc)}" />
   <link rel="canonical" href="{url}" />{alternates("/news/" + a["id"]) if a.get("fr") else ""}
   <meta name="robots" content="index, follow, max-image-preview:large" />
