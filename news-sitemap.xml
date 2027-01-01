@@ -1,6 +1,46 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://bordeaux.bafwire.com/news/tall-ships-bordeaux-july-2027</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-01</news:publication_date>
+      <news:title>2027 on the Garonne: more than 40 tall ships are due in Bordeaux from July 7</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/news/january-2027-changes-home-health</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-01</news:publication_date>
+      <news:title>New in January 2027: heating rules, energy vouchers and a longer winter sale</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/news/census-2027-bordeaux-how-to-answer</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-01</news:publication_date>
+      <news:title>The 2027 census starts on January 21: what to do if your address is picked</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/news/musba-passions-collections-ends-january-4-2027</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-01</news:publication_date>
+      <news:title>Ten years of new arrivals: the Fine Arts Museum’s show ends on Monday</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/news/tbm-fares-january-6-2027</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-01</news:publication_date>
+      <news:title>New TBM fares from January 6: the single ticket stays at €1.90</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://bordeaux.bafwire.com/news/long-weekends-2027</loc>
     <news:news>
       <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
@@ -174,6 +214,46 @@
       <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-29</news:publication_date>
       <news:title>New stamp prices on January 1: a green letter goes to €1.67</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/fr/news/tall-ships-bordeaux-july-2027</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2027-01-01</news:publication_date>
+      <news:title>2027 sur la Garonne : plus de 40 grands voiliers attendus à Bordeaux dès le 7 juillet</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/fr/news/january-2027-changes-home-health</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2027-01-01</news:publication_date>
+      <news:title>Nouveautés de janvier 2027 : chauffage, chèque énergie et soldes plus longs</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/fr/news/census-2027-bordeaux-how-to-answer</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2027-01-01</news:publication_date>
+      <news:title>Recensement 2027 à partir du 21 janvier : que faire si votre adresse est tirée au sort</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/fr/news/musba-passions-collections-ends-january-4-2027</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2027-01-01</news:publication_date>
+      <news:title>Dix ans d’acquisitions : l’accrochage du musée des Beaux-Arts s’achève lundi</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/fr/news/tbm-fares-january-6-2027</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2027-01-01</news:publication_date>
+      <news:title>Nouveaux tarifs TBM le 6 janvier : le ticket à l’unité reste à 1,90 €</news:title>
     </news:news>
   </url>
   <url>
