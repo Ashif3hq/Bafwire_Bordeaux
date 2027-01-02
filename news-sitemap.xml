@@ -1,6 +1,46 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://bordeaux.bafwire.com/news/joliot-curie-boulevard-works-january-11-2027</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-02</news:publication_date>
+      <news:title>Right bank works: what changes on Boulevard Joliot-Curie from January 11</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/news/antiquarian-book-fair-cour-mably-january-2027</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-02</news:publication_date>
+      <news:title>Jules Verne bindings and old prints: Bordeaux’s rare book fair turns 20</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/news/seulgi-lee-goru-goru-frac-meca-april-2027</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-02</news:publication_date>
+      <news:title>A bit of everything by the Garonne: Seulgi Lee’s 25 years of work at the Frac MÉCA</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/news/muse-arkea-arena-january-12-13-2027</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-02</news:publication_date>
+      <news:title>Muse play two nights at Arkéa Arena on January 12 and 13</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://bordeaux.bafwire.com/news/quadrantids-meteor-shower-january-4-2027</loc>
+    <news:news>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-02</news:publication_date>
+      <news:title>Shooting stars before dawn on Monday: Europe is well placed for the Quadrantids</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://bordeaux.bafwire.com/news/tall-ships-bordeaux-july-2027</loc>
     <news:news>
       <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
@@ -161,59 +201,43 @@
     </news:news>
   </url>
   <url>
-    <loc>https://bordeaux.bafwire.com/news/new-years-eve-bordeaux-2027-free-parties</loc>
+    <loc>https://bordeaux.bafwire.com/fr/news/joliot-curie-boulevard-works-january-11-2027</loc>
     <news:news>
-      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-29</news:publication_date>
-      <news:title>New Year’s Eve in Bordeaux: free parties, street celebrations and where to spend midnight</news:title>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2027-01-02</news:publication_date>
+      <news:title>Travaux rive droite : ce qui change boulevard Joliot-Curie à partir du 11 janvier</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://bordeaux.bafwire.com/news/bafwire-medias-websites-advertising-local-shops</loc>
+    <loc>https://bordeaux.bafwire.com/fr/news/antiquarian-book-fair-cour-mably-january-2027</loc>
     <news:news>
-      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-29</news:publication_date>
-      <news:title>Your street knows your shop. Bafwire Medias wants the rest of town to know it too</news:title>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2027-01-02</news:publication_date>
+      <news:title>Reliures Jules Verne et gravures : le Salon du livre ancien de Bordeaux a 20 ans</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://bordeaux.bafwire.com/news/winter-sales-bordeaux-january-6-2027</loc>
+    <loc>https://bordeaux.bafwire.com/fr/news/seulgi-lee-goru-goru-frac-meca-april-2027</loc>
     <news:news>
-      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-29</news:publication_date>
-      <news:title>Winter sales start on January 6 and last five weeks this time</news:title>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2027-01-02</news:publication_date>
+      <news:title>Un peu de tout au bord de la Garonne : 25 ans d’œuvres de Seulgi Lee au Frac MÉCA</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://bordeaux.bafwire.com/news/arlette-gruss-circus-quinconces-january-2027</loc>
+    <loc>https://bordeaux.bafwire.com/fr/news/muse-arkea-arena-january-12-13-2027</loc>
     <news:news>
-      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-29</news:publication_date>
-      <news:title>Under the big top at Quinconces: the Arlette Gruss circus stays until January 24</news:title>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2027-01-02</news:publication_date>
+      <news:title>Muse joue deux soirs à l’Arkéa Arena, les 12 et 13 janvier</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://bordeaux.bafwire.com/news/bordeaux-cairo-direct-flights-winter-2026</loc>
+    <loc>https://bordeaux.bafwire.com/fr/news/quadrantids-meteor-shower-january-4-2027</loc>
     <news:news>
-      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-29</news:publication_date>
-      <news:title>Bordeaux to Cairo without a change: a new Sunday flight this winter</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://bordeaux.bafwire.com/news/archaeology-box-bordeaux-innovation-prototypes</loc>
-    <news:news>
-      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-29</news:publication_date>
-      <news:title>A laboratory in a box for archaeologists, and other ideas from Bordeaux campuses</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://bordeaux.bafwire.com/news/stamp-prices-january-2027</loc>
-    <news:news>
-      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-29</news:publication_date>
-      <news:title>New stamp prices on January 1: a green letter goes to €1.67</news:title>
+      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
+      <news:publication_date>2027-01-02</news:publication_date>
+      <news:title>Étoiles filantes lundi avant l’aube : l’Europe bien placée pour les Quadrantides</news:title>
     </news:news>
   </url>
   <url>
@@ -374,62 +398,6 @@
       <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
       <news:publication_date>2026-12-30</news:publication_date>
       <news:title>Le Mois des petits dans les bibliothèques de Bordeaux commence le 20 janvier</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://bordeaux.bafwire.com/fr/news/new-years-eve-bordeaux-2027-free-parties</loc>
-    <news:news>
-      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-29</news:publication_date>
-      <news:title>Réveillon à Bordeaux : soirées gratuites, fêtes de quartier et où passer minuit</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://bordeaux.bafwire.com/fr/news/bafwire-medias-websites-advertising-local-shops</loc>
-    <news:news>
-      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-29</news:publication_date>
-      <news:title>Votre rue connaît votre commerce. Bafwire Medias veut le faire connaître au reste de la ville</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://bordeaux.bafwire.com/fr/news/winter-sales-bordeaux-january-6-2027</loc>
-    <news:news>
-      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-29</news:publication_date>
-      <news:title>Les soldes d&#x27;hiver commencent le 6 janvier et durent cette fois cinq semaines</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://bordeaux.bafwire.com/fr/news/arlette-gruss-circus-quinconces-january-2027</loc>
-    <news:news>
-      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-29</news:publication_date>
-      <news:title>Sous le chapiteau aux Quinconces : le cirque Arlette Gruss reste jusqu&#x27;au 24 janvier</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://bordeaux.bafwire.com/fr/news/bordeaux-cairo-direct-flights-winter-2026</loc>
-    <news:news>
-      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-29</news:publication_date>
-      <news:title>Bordeaux–Le Caire sans escale : un nouveau vol du dimanche cet hiver</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://bordeaux.bafwire.com/fr/news/archaeology-box-bordeaux-innovation-prototypes</loc>
-    <news:news>
-      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-29</news:publication_date>
-      <news:title>Un laboratoire dans une valise pour les archéologues, et d&#x27;autres idées des campus bordelais</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://bordeaux.bafwire.com/fr/news/stamp-prices-january-2027</loc>
-    <news:news>
-      <news:publication><news:name>Bafwire Bordeaux</news:name><news:language>fr</news:language></news:publication>
-      <news:publication_date>2026-12-29</news:publication_date>
-      <news:title>Timbres : de nouveaux tarifs au 1er janvier, la lettre verte à 1,67 €</news:title>
     </news:news>
   </url>
 </urlset>
